@@ -1,6 +1,197 @@
 {
   "news": [
     {
+      "id": "e49ecee4ac4aa1f270a74b71df8ff2da",
+      "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+      "description": "Foreign investors have made a strong comeback to Indian equities, pumping in a record Rs 1.54 lakh crore in November, marking the highest-ever monthly inflow, driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies. The record inflows follow back-to-back pullouts by Foreign Portfolio Investors (FPIs), who withdrew Rs 34,843 crore in October and Rs.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261129/full-126112900155.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-11-29T19:54:53.656084Z"
+    },
+    {
+      "id": "c8544d6186e3c9132f127466f57002b5",
+      "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
+      "description": "Trading activity of foreign investors, movement in crude oil prices, macroeconomic data announcements and the RBI's interest rate decision are the key factors to drive investors' sentiment this week, market analysts said. Indian equities snapped their four-week winning streak as weakness in banking stocks, rising crude prices and caution ahead of the Reserve Bank of India's monetary policy decision prompted.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261129/full-126112900317.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/foreign-investors-crude-oil-rbi-policy-likely-to-drive-market-this-week-126112900317_1.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings"
+      ],
+      "pubDate": "2026-11-29T19:54:53.655998Z"
+    },
+    {
+      "id": "afb5fa12efb7732607132c0af929c346",
+      "title": "Assam, Chhattisgarh, Haryana, Gujarat weigh listing their power utilities",
+      "description": "The proposed listings come amid the Centre's push to improve the financial health of power utilities and reduce losses; Maharashtra's MSEDCL is eyeing a ₹9,500 crore IPO. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.business-standard.com/assets/web-assets/images/Business_Standard_1_685x385.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/ipo/assam-chhattisgarh-haryana-gujarat-weigh-listing-their-power-utilities-126112900600_1.html",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-11-29T19:54:53.655894Z"
+    },
+    {
+      "id": "2657be69074c089dab80cca9fbabc364",
+      "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal",
+      "description": "British American Tobacco plans to sell its remaining ITC Hotels shares, continuing its withdrawal from the hotel chain. The $246 million block deal follows a December stake sale, and aligns with CEO Tadeu Marroco’s stated intention to divest at the right time. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/itc_1795940835831_wbmJ_1795940836258_jZO8_90dfc6da-22e1-4622-aec4-c66daa6bc224_HVpp.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-11-29T19:54:52.926243Z"
+    },
+    {
+      "id": "89cf71a9a0d768e3df97f252f80fea04",
+      "title": "Louis Vuitton plans China leadership change amid sales slump; Daniel DiCicco may exit role",
+      "description": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time when the luxury giant is grappling with a steep sales decline in the key market. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/MixCollage-29-Nov-2026-09-11-PM-6803_1795966901657_AfTU_1795966907422_Vx7S_868714b7-a7ac-42bf-a539-ebe5a286ec21_dVrw.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/louis-vuitton-plans-china-leadership-change-amid-sales-slump-daniel-dicicco-may-exit-role-11795965920286.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-11-29T19:54:52.925837Z"
+    },
+    {
+      "id": "aebfcd9f2cbeea0707e5947234e850e8",
+      "title": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata & every shareholder - Top discussion points",
+      "description": "Tata Sons faces key decisions on its IPO, leadership and shareholder disputes as Noel Tata and N Chandrasekaran prepare for a crucial November 30 meeting. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/tata_1795967483829_cdBI_1795967484083_seCx_721c17fe-94e8-4620-8f4a-600157f787e6_4qlC.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html",
+      "type": "news",
+      "categories": [
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-11-29T19:54:52.925800Z"
+    },
+    {
+      "id": "15505b5ecc3ea05065136f2587ee616a",
+      "title": "Who is Sam Liang? The man behind AI startup Otter.ai that generates $100 million in revenue",
+      "description": "From recording university lectures on a Sony Walkman to building an AI-powered meeting assistant used by more than 40 million people, Sam Liang’s journey reflects how a personal challenge evolved into a multimillion-dollar business opportunity. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/G3WonsGasAA6zo6_1795971587559_qtL8_1795971598659_xAQz_c4f8fef1-356b-40ca-b1f5-88a202498bc0_QAIY.jpeg",
+      "fullArticleLink": "https://www.livemint.com/companies/people/who-is-sam-liang-the-man-behind-ai-startup-otter-ai-that-generates-100-million-in-revenue-11795971604231.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-11-29T19:54:52.925495Z"
+    },
+    {
+      "id": "8dad1d4af852347fe32d95c64bf694e7",
+      "title": "Gold jewellery in UAE: Who buys it and what holds shoppers back? Key findings from World Gold Council",
+      "description": "The World Gold Council’s findings highlight that gold jewellery remains desirable in the UAE market, yet everyday concerns about price, authenticity, and usability continue to shape purchase decisions for domestic buyers and tourists alike. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/28/1600x900/logo/gold_1795864023970_92i7_1795864045993_dklw_0ef57b88-d84d-4601-82b2-51f8f74382fd_YIsh.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/commodities/gold-jewellery-in-uae-who-buys-it-and-what-holds-shoppers-back-key-findings-from-world-gold-council-11795862397741.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-11-29T19:54:52.246253Z"
+    },
+    {
+      "id": "0768be9945f268f1b8a8cdcb7c3b0fc0",
+      "title": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list",
+      "description": "MSCI’s index changes, effective 30 Nov, are expected to drive buying and selling by passive funds. India’s Emerging Markets weight rises from 11.5% to 11.7%, potentially bringing $2 billion in inflows. Global Standard additions include LIC, Adani Green Energy and Meesho; PI Industries is excluded. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/MSCI_Rejig_Alert_Stocks_in_Focus_1795931137818_haQG_1795931142798_AI6j_f3a0c018-fb8c-402d-8a16-1f9c94e765fb_bk74.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/msci-rejig-alert-adani-green-coforge-groww-ntpc-lic-among-stocks-to-see-action-on-monday-november-30-check-list-11795928001522.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Corporate"
+      ],
+      "pubDate": "2026-11-29T19:54:52.245951Z"
+    },
+    {
+      "id": "ba845d931f65768d75b6be792e8ca834",
+      "title": "Stocks to buy in December:ICICI Bank, Eternal, Shadowfax, TVS Motors, among 11 others, JM Financial's top long-term bets",
+      "description": "JM Financial has refreshed its three-year stock-pick list, retaining eight companies and adding seven. The 15 selections span large-, mid- and small-cap stocks, with the brokerage focusing on opportunities where earnings growth and business performance—not valuation expansion alone. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/December_Stock_Picks_Long_Term_Bets_1795935438037_6PmF_1795935442439_O3DQ_65e270d6-5d30-481e-8816-644bbcd76ff1_Fumj.png",
+      "fullArticleLink": "https://www.livemint.com/market/stocks-to-buy-in-december-icici-bank-eternal-shadowfax-tvs-motors-among-11-others-jm-financials-top-long-term-bets-11795931927406.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-11-29T19:54:52.245889Z"
+    },
+    {
+      "id": "c3dafd7d1600dc3260355fadee257849",
+      "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be",
+      "description": "After a strong November rally, the Nifty 50 ended the week lower as rising crude prices, banking weakness and caution ahead of the RBI decision prompted profit-taking. Its December direction will depend on policy signals, investor flows and global cues, with 25,900–26,100 acting as key resistance. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/NSE_Bullish_December_Market_Outlook_1795940254101_zd1y_1795940258598_iic3_23e7e06a-6acc-4aef-89b1-7e2bc6a83159_fXg7.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Earnings"
+      ],
+      "pubDate": "2026-11-29T19:54:52.245801Z"
+    },
+    {
+      "id": "fd63dcf73aaea74f5b902007b070ea61",
+      "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
+      "description": "Stock market outlook: According to Ponmudi R, CEO - Enrich Money, Indian equities enter the coming week following a pause in the recent rally, with the market's ability to hold key support levels likely to determine the next directional move. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/factors_1795946618996_SFQJ_1795946619124_7QKn_10306b67-b7d1-4901-92d3-d5012ee2d3c7_eiFb.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-market-next-week-rbi-mpc-to-us-job-data-top-5-factors-that-may-dictate-sensex-nifty-movement-check-list-11795943676211.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-11-29T19:54:52.245707Z"
+    },
+    {
+      "id": "e27bd8efd105fd61000e6f1256b4c8a6",
+      "title": "TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details",
+      "description": "Tata Group stocks will remain in focus on Monday, November 30, as Tata Sons board will consider roadmap for market listing, re-appointment of N Chandrasekaran. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/29/1600x900/logo/tata_group_1795964509672_pJQr_1795964509821_IZzY_ae1321f5-fdb3-4ecc-af56-9c332d299d71_cqbc.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/tcs-tata-steel-tata-motors-shares-in-top-focus-on-mon-nov-30-amid-important-tata-sons-board-meeting-agenda-details-11795963156999.html",
+      "type": "news",
+      "categories": [
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-11-29T19:54:52.245460Z"
+    },
+    {
+      "id": "5eb7153905c80e73d5f6e892c47a8d94",
+      "title": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+      "description": "Archer Hospitality plans to invest around Rs 200 crore to increase its portfolio to 750 keys. The company will focus on expanding its Astor brand into boutique hotels while adding new properties. New hotels are being signed in Goa and a major expansion is planned for the Agra location. They expect revenues to grow to Rs 150 crore in 18.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136261459,imgsize-20670.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/archer-hospitality-targets-rs-300-cr-revenue-750-keys-by-2031-plans-rs-200-cr-investment/articleshow/136261459.cms",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-11-29T19:54:51.599089Z"
+    },
+    {
+      "id": "c024a8e452b30e8347cda468e25f1e90",
+      "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+      "description": "New Delhi, Nov 29 (IANS) A jumbo 50 bps rate hike call for December policy by the Reserve Bank of India (RBI) now looks certain and a 25 bps rate hike is an outlier amid inflation hitting 6 per cent — irrespective of the strong GDP growth in Q2 — a report by SBI Research said on Sunday.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136263746,imgsize-344320.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-likely-to-raise-rates-by-50-bps-in-december-policy-sbi-research/articleshow/136263746.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-11-29T19:54:51.598892Z"
+    },
+    {
       "id": "df58563c8a6c669db9b7e4407af76ba9",
       "title": "Supriya Lifescience shares soar 9% as firm to mull first-ever buyback",
       "description": "Supriya Lifescience's board meeting is scheduled to be held on Wednesday, December 2, 2026, to consider and approve the proposal for the buyback of the equity shares of the company. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14845,197 +15036,6 @@
         "Corporate"
       ],
       "pubDate": "2026-10-21T03:17:27.839791Z"
-    },
-    {
-      "id": "991e3084b7872502f3bab3926a76cf93",
-      "title": "More bad news for Starlink? After India, Ukraine controversies, European telcos plan to launch own satellite service",
-      "description": "Europe’s four largest telecom companies are exploring plans to launch their own satellite mobile services to reduce reliance on Elon Musk’s Starlink amid rising geopolitical tensions. Starlink has also faced controversies involving India and Ukraine. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/Musk_Starlink_Europe_1792468974466_u94B_1792468974597_XGYa_e234dfb9-dd57-49e1-96c8-76d0d9dfe68b_hDuK.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/news/more-bad-news-for-starlink-after-india-ukraine-controversies-european-telcos-plan-to-launch-own-satellite-service-11792467505049.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.775588Z"
-    },
-    {
-      "id": "9810723edc4ab32ccd643b8697c3cf9d",
-      "title": "Who is Lily Vadera? HDFC Bank reappoints former RBI executive director as Kaizad Bharucha seeks departure",
-      "description": "HDFC Bank’s board has approved Lily Vadera’s reappointment as an independent director for three years, from November 2026 to November 2029, subject to shareholder approval.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/Lily_Vadera_1792481463520_R6Hr_1792481472866_WZy2_87a54ebe-f558-45ec-a9ee-4a638436554d_BPLF.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/people/who-is-lily-vadera-hdfc-bank-reappoints-former-rbi-executive-director-as-kaizad-bharucha-seeks-departure-11792480693133.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.775468Z"
-    },
-    {
-      "id": "caddef60861baa1beb992868c4f308e1",
-      "title": "Who is Harish Bhat? Why the Tata veteran resigned from Trent's board and what he told Noel Tata",
-      "description": "Harish Bhat submitted his resignation to Chairman Noel Tata recently. He stepped down from the Board of Directors of Trent Ltd as per the documents. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/21694_1792506368753_XCq8_1792506372156_lViq_d5fec1ea-fd19-4ba9-a974-0b765d88d9e7_O7sA.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/people/who-is-harish-bhat-why-the-tata-veteran-resigned-from-trents-board-and-what-he-told-noel-tata-11792500019973.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.775053Z"
-    },
-    {
-      "id": "db0a2b91887a7ca33a31c0ff2ac615d3",
-      "title": "SpaceX shares: Down 35% from IPO listing peak, Elon Musk firm to declare earnings today - When, where to check online",
-      "description": "SpaceX will report its third-quarter results on October 20, with investors focused on Starlink’s growth, subscriber gains and profitability, as well as rising investment in AI-related businesses. The results come after shares fell 35% from their post-IPO peak. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/SpaceX_Stock_Plunge_at_Sunset_1792480010569_Sdux_1792480094879_VZk6_1b66c2bf-50f0-4e73-8d99-8e15dbcc16c3_QBvc.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/spacex-shares-down-35-from-ipo-listing-peak-elon-musk-firm-to-declare-earnings-today-when-where-to-check-online-11792477309523.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-20T16:20:34.033311Z"
-    },
-    {
-      "id": "b41c909e26d8dbc0232361f1cf259b37",
-      "title": "Analysis ahead of Reliance Jio IPO: Bharti Airtel is better or Mukesh Ambani shares? Top value things before bid opens",
-      "description": "Reliance Jio Platforms’ ₹30,213-crore IPO opens October 21, 2026. Motilal Oswal recommends subscribing, citing Jio’s scale, earnings growth, 5G and digital opportunities, and lower valuation than Bharti Airtel. Investors should monitor ARPU growth, returns and digital-services monetisation. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/maxresdefault_1792510439238_lImJ_1792510444426_FQtl_25af4cc8-5132-4658-b3eb-aedf2f9ecb6b_SMrA.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/ipo/analysis-ahead-of-reliance-jio-ipo-bharti-airtel-is-better-or-mukesh-ambani-shares-top-value-things-before-bid-opens-11792481253599.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.033268Z"
-    },
-    {
-      "id": "be3b7002691e379f703c788591e13908",
-      "title": "Crash! KOSPI in free fall? South Korea stock market down another 5%, tanks 40% from record high- What’s driving AI rout?",
-      "description": "South Korea’s KOSPI extended its decline as doubts about AI investment returns, semiconductor valuations and financing risks rattled technology stocks. Heavy reliance on Samsung Electronics and SK Hynix has amplified losses. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/KOSPI_Crash__Seoul_Markets_Plunge_1792488135865_FNkt_1792488142045_OPde_daf525b8-736e-459c-8716-f169dfe1acd2_5tgb.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/crash-kospi-in-free-fall-south-korea-stock-market-down-another-5-tanks-40-from-record-high-what-s-driving-ai-rout-11792483921193.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.033138Z"
-    },
-    {
-      "id": "b96068a304be63adb57117837f43e0a9",
-      "title": "Multibagger: Union Bank of India shares up 300% in 5 years; can rally accelerate after Q2 results? What Systematix say",
-      "description": "Systematix raised its Union Bank of India target price to ₹215 and maintained a buy rating after quarterly profit exceeded estimates. Profit rose 30.3% year on year, supported by lower provisions and wider margins, while asset quality improved. The shares remain about 60% below their 2010 peak. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/Multibagger_Stock_Growth__Time_to_Buy__17924908238_1792490842447_FB1G_1792490842602_FrsT_6d5ff91b-ed06-4722-a263-21d54b8d219f_8V8k.png",
-      "fullArticleLink": "https://www.livemint.com/market/multibagger-union-bank-of-india-shares-up-300-in-5-years-can-rally-accelerate-after-q2-results-what-systematix-say-11792490511697.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032983Z"
-    },
-    {
-      "id": "18f0ebdce2f3985b79736a1b26ce9465",
-      "title": "Reliance Jio IPO: Massive bids top $25 bn amount for anchor book! How Mukesh Ambani firm attracted top-notch investors",
-      "description": "Reliance Jio Platforms’ ₹30,213 crore IPO drew anchor bids exceeding 30 times the available shares, attracting major global and domestic investors. The company plans to use up to ₹27,500 crore of proceeds to repay Reliance Jio Infocomm borrowings.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/maxresdefault_1792510410372_FSKq_1792510417235_Xk90_6b52dacd-058f-4c76-a13b-4cbce7287fb6_0gGJ.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/ipo/reliance-jio-ipo-massive-bids-top-25-bn-amount-for-anchor-book-okhow-mukesh-ambani-firm-attracted-top-notch-investors-11792488288719.html",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032943Z"
-    },
-    {
-      "id": "9024f7e2ec86dde38e59dff0e0720efb",
-      "title": "Titan Q2 results 2026 date: Check Rekha Jhujhunwala portfolio stock returns, target, support - Should you buy?",
-      "description": "Titan Company will review and approve its unaudited Q2 and first-half FY27 results at a November 5 board meeting. No dividend consideration has been announced. Investors will focus on jewellery margins, demand, and performance across watches and eyewear. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/Titan_Q2_Results__Market_Momentum_1792497533228_VJGF_1792497572075_6ch0_e6319d98-04b6-4e56-9292-4d8f781c4085_EW4H.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/titan-q2-results-2026-date-check-rekha-jhujhunwala-portfolio-stock-returns-target-support-should-you-buy-11792495713454.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032866Z"
-    },
-    {
-      "id": "6ab601f70da2ddb26fc447c2b2097bbc",
-      "title": "SpaceX IPO vs upcoming Anthropic IPO: Will Claude maker beat Elon Musk’s $75 bn record?",
-      "description": "SpaceX raised $75 billion in its June 2026 IPO, setting a record with a $1.77 trillion valuation. Anthropic is reportedly considering a November listing targeting up to $100 billion at a $2 trillion valuation, but its plans remain unconfirmed amid fierce competition for AI investment. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/SpaceX_vs_Anthropic__IPO_Showdown_1792497718458_xFst_1792497731571_BEKJ_9d82e5ed-84fe-4353-a293-e6f8121c1597_sRty.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/spacex-ipo-vs-upcoming-anthropic-ipo-will-claude-maker-beat-elon-musk-s-75-bn-record-11792493013233.html",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032830Z"
-    },
-    {
-      "id": "c48554d649d42fcfbf890b118d98e8c6",
-      "title": "Jio IPO has lenders, brokerages pushing retail participation with loans, marketing reach out",
-      "description": "After attracting global institutions as anchor investors, Jio Platforms is next targeting retail buyers in India’s largest IPO. Non-banks and brokerages are into a marketing overdrive and offering short-term financing amidst strong grey-market interest. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/logo/Jio_1792434199780_djM7_1792434200023_zK8X_d602ff13_1792503281309_sb2v_1792503281536_TvAG_1548ea9e-c8d7-4c06-908d-4611ae7ba8e6_lQ5E.JPG",
-      "fullArticleLink": "https://www.livemint.com/market/india-jio-ipo-lenders-brokerages-push-retail-participation-with-loans-marketing-11792473742375.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "IPO"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032723Z"
-    },
-    {
-      "id": "9a6f8e08c41fd8a8b7bd9ea46978c86a",
-      "title": "Big-ticket IPOs have struggled to deliver bumper listing gains. Can Mukesh Ambani backed Reliance Jio buck the trend?",
-      "description": "Several of India’s biggest IPOs, including those of Hyundai Motor India, LIC and Paytm, delivered weak or modest listing gains. Jio Platforms may break that pattern: anchor investors showed strong demand and its grey market premium points to a potential premium. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/20/1600x900/maxresdefault_1792510431743_4EPe_1792510438400_iAYT_dd6e9714-cf9e-4554-80e0-4e42c2cccbd0_6pab.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/bigticket-ipos-have-struggled-to-deliver-bumper-listing-gains-can-mukesh-ambani-backed-reliance-jio-buck-the-trend-11792505293980.html",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:34.032679Z"
-    },
-    {
-      "id": "ab9b03da367e26e70d5ebdd3b2b90e6f",
-      "title": "Jio IPO opens tomorrow: How can investors maximise allotment chances under Rs 2,500 crore RIL shareholders quota",
-      "description": "The much-anticipated Reliance Jio Platforms IPO is launching for public subscription starting October 21, 2023. Shareholders of Reliance Industries can benefit from a Rs 2,500 crore reservation aimed at maximizing their investment opportunities. Those eligible are encouraged to apply in both the shareholder and retail categories. Shares are priced between Rs 1,065 and Rs 1,119, with allotments set for October.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135064168,imgsize-78271.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/jio-ipo-opens-tomorrow-how-can-investors-maximise-allotment-chances-under-rs-2500-crore-ril-shareholders-quota/articleshow/135064168.cms",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-20T16:20:33.303367Z"
-    },
-    {
-      "id": "03c10a96968545c20c0f04a3f5e37d9c",
-      "title": "Market Trading Guide: Federal Bank among 4 stock recommendations for Wednesday",
-      "description": "Indian equities weakened amid negative global cues and selling in private banks and IT stocks, pushing the Nifty below 23,000. Choice Equity Broking’s Sachin Gupta recommends four stocks—Federal Bank, ACME Solar, Dr Reddy’s Laboratories and Union Bank—for potential upside. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135067719,imgsize-6938.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-federal-bank-among-4-stock-recommendations-for-wednesday/slideshow/135067773.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Banking"
-      ],
-      "pubDate": "2026-10-20T16:20:33.303325Z"
-    },
-    {
-      "id": "57967d3566e33ee37750118c09562706",
-      "title": "US Stocks: 3M lifts annual profit forecast on cost controls, price hikes",
-      "description": "3M has revised its profit outlook for the year, expecting a boost in adjusted earnings per share. Their quarterly revenue reflects growth thanks to the safety and industrial segment. Strong industrial demand and sales increases in targeted markets are contributing factors. Despite hurdles in some consumer areas, 3M is successfully unveiling innovative products while focusing on improving customer service.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135068806,imgsize-99348.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-3m-lifts-annual-profit-forecast-on-cost-controls-price-hikes/articleshow/135068806.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-20T16:20:32.653847Z"
     }
   ]
 }
