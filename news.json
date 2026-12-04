@@ -1,6 +1,196 @@
 {
   "news": [
     {
+      "id": "1907d0077aa050c1d219d726553a1ede",
+      "title": "Anthropic’s blockbuster IPO delivers tax jackpot: $1 billion for California, $60 million for New York City",
+      "description": "Anthropic’s November IPO generated $1 billion in California income tax revenue, equal to half the state’s projected $2 billion budget shortfall but less than 0.5% of its annual budget.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/GLOBAL-MARKETS-RISKS-1_1796355223430_jNaG_1796355233836_XNT6_eb53915d-c057-411d-bd08-220d333c5de6_pzmi.JPG",
+      "fullArticleLink": "https://www.livemint.com/companies/news/anthropics-blockbuster-ipo-delivers-tax-jackpot-1-billion-for-california-60-million-for-new-york-city-11796354932157.html",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-04T12:55:53.597457Z"
+    },
+    {
+      "id": "b0f74190a7dca1cec70af69fec3a209f",
+      "title": "Reliance’s ₹20 bet: Campa enters India’s prebiotic soda market to take on Paper Boat Zero, RAW POP and PLIX",
+      "description": "Reliance has launched Campa POP, a prebiotic soda in cumin-lemon and cloudy lemon flavours, priced at ₹20 for 200 ml. The low price and familiar Indian flavours set it apart from many specialist rivals costing ₹60 or more.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/Campa_POP_1796370074242_Sdro_1796370084006_tJSE_3457267a-843a-4ccf-8193-da979fb5527d_RIRG.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/reliances-20-bet-campa-enters-india-s-prebiotic-soda-market-to-take-on-paper-boat-zero-raw-pop-and-plix-11796369822138.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-04T12:55:53.597295Z"
+    },
+    {
+      "id": "f6b7047a2e6de791b9785930666cb302",
+      "title": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
+      "description": "The US retailer will buy back as much as 14% of the eligible shares, depending on when they were granted to Flipkart staff. The relatively limited offer could disappoint Flipkart’s top leadership, who’ve been banking on a much bigger liquidity event. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/WALMART-RESULTS-INTERNATIONAL-0_1696733268068_1796379766427_vdHC_7ec40156-c10e-4929-82a3-1e441e8befd7_4QEu.JPG",
+      "fullArticleLink": "https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO"
+      ],
+      "pubDate": "2026-12-04T12:55:53.597207Z"
+    },
+    {
+      "id": "f0c1c90d1bb074cd57ebc20005da402c",
+      "title": "Nifty IT index jumps over 2%; IT stocks HCL Tech, Tech Mahindra, TCS among top gainers | What's behind the rally?",
+      "description": "HCL Technologies emerged as the top gainer on the Nifty 50 index, with its shares rising 3.18% to ₹1,422.30 apiece on the NSE. Tech Mahindra followed as the second-best performer, advancing 2.73% to ₹920.50 per share. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/it_stocks_rll_1796358367253_PC9U_1796358367383_UCJh_6219e86b-6b6c-4611-b286-6aaf74d75463_307M.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-over-2-it-stocks-hcl-tech-tech-mahindra-tcs-among-top-gainers-whats-behind-the-rally-11796357191040.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025801Z"
+    },
+    {
+      "id": "7cf4690ff5378aed3c6c3060f2e00a5d",
+      "title": "RBI MPC meeting rate hike decision today: Bad news for loan borrowers; 50 bps announced by Guv Sanjay Malhotra in speech",
+      "description": "The RBI raised its benchmark repo rate by 50 basis points to 6%, marking its second consecutive hike. The decision followed a three-day Monetary Policy Committee meeting and comes after the central bank shifted to calibrated tightening in its previous policy. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/RBI_Policy_December_2026_1796356537331_2dfm_1796356544671_VAwR_097adaf3-b543-4486-b10b-6db16201f88a_UtW4.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025766Z"
+    },
+    {
+      "id": "c899632b791143c76901b78363b12d54",
+      "title": "RBI MPC Meeting 50 bps decision sparks market rally! Here's how banking, financial and home loan stocks reacted? Details",
+      "description": "The RBI raised the repo rate by 50 basis points to 6%, prompting a 1.5% rise in the Nifty Bank index and mixed moves across financial stocks. Investors weighed potential gains to bank lending yields against higher funding costs and pressure on borrowing demand and margins. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/RBI_MPC_Meeting__Banking_Stocks_Surge_179636232519_1796362334491_iF8l_1796362335007_sq4M_f35d0144-ec8a-4d15-94c7-08b35ffb6522_PA6P.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-50-bps-decision-sparks-market-rally-heres-how-banking-financial-and-home-loan-stocks-reacted-details-11796361821562.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025674Z"
+    },
+    {
+      "id": "aa8fdc58f22fd0074d306263f42d49d4",
+      "title": "How RBI MPC 50 bps rate hike impacted Bank Nifty: 600 points jump | Axis Bank, Kotak Mahindra Bank among top gainers",
+      "description": "Stock market today: Axis Bank shares gained 3.70% to hit an intraday high of ₹1,461.70, while PNB advanced 3.40% to ₹150.74. Kotak Mahindra Bank shares climbed 2.90% to an intraday high of ₹533. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/bank_nifty__1796362443010_GMQk_1796362443125_Gwzb_1a1756c6-8734-4c9b-a3ee-76eea1fcd378_o6Ha.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/how-rbi-mpc-50-bps-rate-hike-impacted-bank-nifty-600-points-jump-axis-bank-kotak-mahindra-bank-among-top-gainers-11796361743129.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025611Z"
+    },
+    {
+      "id": "5121ab19ac1a5d734d9e40ec5b1c5fd8",
+      "title": "Indian bonds drop as RBI surprises with 50 bps rate hike",
+      "description": "The ten-year bond yield jumped as much as 9 bps to 7.39%, the most in nearly eight weeks, after the RBI delivered outsized repo rate hike today. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/currency_notes_1796363150701_ugv7_1796363150819_9w56_93c57551-bb79-4514-84bd-29ec8c365aab_Xrmy.JPG",
+      "fullArticleLink": "https://www.livemint.com/market/bonds/indian-bonds-drop-as-rbi-surprises-with-50-bps-rate-hike-11796362641909.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025579Z"
+    },
+    {
+      "id": "ca3f8a84e31f6a7d05d5e9939274b2f2",
+      "title": "RBI MPC Meeting: Big decision for ‘Enhancing Ease of Foreign Investment’ - These four measures announced; what they mean",
+      "description": "The RBI Governor proposed the introduction of a Single Access Route for fresh foreign portfolio investments (FPIs) in eligible corporate debt securities, excluding money market instruments, replacing the General and VRR routes. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/RBI_1796366936311_zc59_1796366945825_W0Hd_d5f67f73-baa8-474c-9268-e6fed940f667_M5Ph.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-big-decision-for-enhancing-ease-of-foreign-investment-these-four-measures-announced-what-they-mean-11796365860854.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025485Z"
+    },
+    {
+      "id": "126486c111d915e8aa1cfd8490ac86ab",
+      "title": "Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses",
+      "description": "Sensex and Nifty rebounded after the RBI raised its repo rate by 50 basis points to 6%, while realty stocks weakened. Technical analyst Amol Athawale recommends Hindalco, Axis Bank and Nykaa for the next one to two weeks, with specified targets and stop-loss levels. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/Kotak_Neo_Bullish_Stock_Picks_1796372445441_ml6c_1796372454227_yKp4_61f27ed4-306f-4db8-bb2b-d67dca863b40_YRkY.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-hindalco-axis-bank-nykaa-kotak-neo-suggests-3-shares-for-short-term-check-targets-stop-losses-11796372096931.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025261Z"
+    },
+    {
+      "id": "e4934053f8953218c2d86dd0905bf803",
+      "title": "RBI's 50 bps rate hike impact: Will fintech lenders face higher funding costs? What it means for loan platforms, brokers",
+      "description": "Fintech stocks traded mixed on 4 December after the RBI raised its repo rate to 6% and announced measures for the sector. Paytm, PB Fintech and Angel One fell, while Groww gained. Analysts said higher funding costs may weigh on lending platforms, while payments firms are relatively insulated. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/RBI_Seal_Fintech_and_Rising_Rates_1796375322616_UJCx_1796375326191_MeK5_1fb9e96b-331a-4d74-8f5b-66eebc1390a3_wDOt.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rbis-50-bps-rate-hike-impact-will-fintech-lenders-face-higher-funding-costs-what-it-means-for-loan-platforms-brokers-11796373225842.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025103Z"
+    },
+    {
+      "id": "950a52b5540b4dcdba5be0a8fecc203f",
+      "title": "City Union Bank shares crash 6% despite Bank Nifty's big fly after RBI repo rate hike; what went wrong for the PSU bank?",
+      "description": "City Union Bank shares fell 6.15% on December 4, extending a two-session decline to about 11%, even as the Nifty Bank rose. Investors are weighing higher deposit costs and pressure on margins against the RBI’s proposed bond-funding route, while slower gold lending could constrain loan growth. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/City_Union_Bank_Shares_Crash_1796377719459_eMJP_1796377734718_vuPG_4c215c3e-cd22-4a94-a120-ac5b2bb1f683_AV42.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:53.025059Z"
+    },
+    {
+      "id": "91baa0c26d5ce24c9cbd39a1582183bf",
+      "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
+      "description": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes, despite valuation and investor selling risks. This key financial update highlights evolving market dynamics, strategic corporate.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136442012,imgsize-170152.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-04T12:55:52.391660Z"
+    },
+    {
+      "id": "91e74f606d94e207b9c4b0796a2ed0d5",
+      "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+      "description": "The RBI raised the repo rate by 50 basis points to 6%, upgraded FY27 GDP growth projections and revised inflation estimates. Key policy changes aim to strengthen bank fundraising, expand overseas investor access to corporate debt and support India's external stability. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136452641,imgsize-12100.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:52.391608Z"
+    },
+    {
+      "id": "dd00824a4d5e8a4f1661dd59d76cf1dd",
+      "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+      "description": "The Indian rupee closed nearly unchanged against the dollar following a larger than expected rate hike. The Reserve Bank of India increased its benchmark repo rate by 50 basis points to 6%. This decision reflected ongoing inflationary pressures and an open-ended policy path moving forward. Economists now anticipate upcoming US non-farm payroll data that could impact Federal Reserve rate hike.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136449679,imgsize-33872.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-04T12:55:51.830145Z"
+    },
+    {
       "id": "cc1a92fd4aacdda2deb437f496c51971",
       "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
       "description": "The equal partnership will develop AI-powered enterprise products, using Reliance's businesses to test them before taking the technology to customers in the US and Europe. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14834,191 +15024,6 @@
         "Banking"
       ],
       "pubDate": "2026-10-23T16:27:02.316212Z"
-    },
-    {
-      "id": "5485e130e976e8cf9c449b9fced39c61",
-      "title": "Silver ETFs dip nearly 3% as rate hike fears overshadow safe-haven appeal",
-      "description": "HDFC Silver ETF was down 2.7 per cent, Tata Silver ETF, SBI Silver ETF, Kotak Silver ETF, UTI Silver ETF, Axis Silver ETF, Mirae Asset Silver ETF, and DSP Silver ETF were down over 2 per cent. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261022/full-126102200681.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/silver-etfs-dip-nearly-3-as-rate-hike-fears-overshadow-safe-haven-appeal-126102200681_1.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:45.798951Z"
-    },
-    {
-      "id": "c512c35d72cb08942f1eda723c821443",
-      "title": "Oil price surge keeps Nifty in red, Sensex sheds 460 points on Thursday",
-      "description": "Nifty fell 0.54 per cent to 22,687.65 as Brent crude climbed above $112 a barrel, with oil-sensitive stocks dragging markets lower amid renewed tensions in West Asia. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261022/full-126102201522.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/oil-price-surge-keeps-nifty-in-red-sensex-sheds-460-points-on-thursday-126102201522_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-23T03:21:45.798672Z"
-    },
-    {
-      "id": "f463ec47bbe0f45007ec1ff33534a9c6",
-      "title": "Nifty set to log 3rd longest technical correction; shallowest in history",
-      "description": "The Nifty on Friday is set to register its longest time-wise technical correction (trading below long-term average) since Jan 2012, totalling 160 days. Index is below its 200-DMA since Feb 27, 2026. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261023/full-126102300066.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/nifty-logs-third-longest-technical-correction-shallowest-in-its-history-126102300066_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-23T03:21:45.798503Z"
-    },
-    {
-      "id": "abac154859d10dd39671b0d021e9761b",
-      "title": "Stock Market LIVE: GIFT Nifty rises over 100 pts; Asia markets tumble on AI-spending concern",
-      "description": "Sensex Today | Stock Market LIVE Updates Friday: The GIFT Nifty indicated a gap-up open for the Nifty50 index. Asian markets were trading lower in early deals. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261023/full-126102300078.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/stock-market-live-october-23-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-jio-ipo-q2-results-today-126102300078_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-23T03:21:45.798443Z"
-    },
-    {
-      "id": "c85c0325f740eaae26704efe7c02bee1",
-      "title": "Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",
-      "description": "Stocks to watch today: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, Jindal Stainless, Rallis India, Infosys, JSW Steel, Tech Mahindra, among others, will be in focus today. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261023/full-126102300089.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/stocks-to-watch-emudhra-infosys-swiggy-hpcl-havells-sun-pharma-jsl-126102300089_1.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:45.798299Z"
-    },
-    {
-      "id": "0c6c8ed6bf721edba7cba0300f703d0c",
-      "title": "7-Eleven shuts remaining 31 India outlets after ₹90 cr FY26 loss: When did it open first with Reliance; what’s next?",
-      "description": "7-Eleven has closed its last 31 Indian stores in Mumbai and Pune, ending its five-year franchise partnership with Reliance Retail after reporting a nearly ₹90 crore net loss in FY26. Its parent company says it remains interested in serving Indian customers through other possible strategies. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/22/1600x900/logo/Untitled_Design_1792678851717_u4A1_1792678855414_x0dK_aec38cdd-b81e-4cd9-9c67-b1e14179737a_fhFS.png",
-      "fullArticleLink": "https://www.livemint.com/companies/news/7eleven-shuts-remaining-31-india-outlets-after-rs-90-cr-fy26-loss-when-did-it-open-first-with-reliance-what-s-next-11792676633344.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:45.136076Z"
-    },
-    {
-      "id": "01dc37cb7eb7981ee673b45e7c0c0539",
-      "title": "Three Iveco investors stand to gain €63 million as Tata Motors races to secure buyout",
-      "description": "At Tata’s revised offer price of €14.40 per share, the three investors could make a combined gain of about €63 million, in addition to the estimated €288 million in extraordinary dividends received from Iveco in April. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/22/1600x900/logo/IVECO-M-A--0_1753945543831_1753945571023_1792661647406_fW0N_2c8a9cd2-eb66-4b33-87f6-74d7bfc6a911_8ukE.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/tata-motors-iveco-acquisition-deal-status-shareholders-approval-11792650839298.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:45.135821Z"
-    },
-    {
-      "id": "4ac0bf1caf064114f2b2c4b46b1e3523",
-      "title": "OpenAI cuts valuation target by $150 bn to $1.25 tn | Why it has scaled back its funding ambitions ahead of IPO",
-      "description": "OpenAI has lowered its valuation target by $150 billion to $1.25 trillion as it negotiates a funding round of up to $30 billion. Investor concerns about AI spending are mounting, while the company has delayed its IPO until next year. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/23/1600x900/logo/OPENAI-REVENUE_1792721668464_I7hI_1792721668651_6QCi_e8034b80-57c5-46ca-96d5-532f83257441_7Cgd.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/news/openai-cuts-valuation-target-by-150-bn-to-1-25-tn-why-it-has-scaled-back-its-funding-ambitions-ahead-of-ipo-11792720384756.html",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-10-23T03:21:45.135622Z"
-    },
-    {
-      "id": "946a618ca962d85379dc2b3bb4e3b5d9",
-      "title": "IT stocks rebound sharply in October: TCS gains 22%, Wipro and Tech Mahindra gain 20% — 3 key reasons behind the jump",
-      "description": "Indian IT stocks rebounded sharply in October, with the Nifty IT index rising 16% as stronger-than-expected quarterly results, attractive valuations, and easing concerns about AI disruption revived investor interest. The index recovered from July lows but remains down about 16% this year. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/22/1600x900/logo/Nifty_IT_rebound_1792674845064_jgfo_1792674928984_FjiN_72fd5ee0-2b17-4312-91e1-dff9e8f54306_fbiI.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/it-stocks-rebound-sharply-in-october-tcs-gains-22-wipro-and-tech-mahindra-gain-20-3-key-reasons-behind-the-jump-11792671461699.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:44.568764Z"
-    },
-    {
-      "id": "23c40a1cd187f3e3c08843246dd8c79a",
-      "title": "Indian shares seen opening higher after 3-session drop; oil surge clouds outlook",
-      "description": "Both the Nifty and Sensex indexes are down about 2% so far this week, with sentiment dampened by a rise in Brent crude oil futures to $113.5 a barrel, on concern over further energy disruption after Houthi attacks on top exporter Saudi Arabia. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/23/1600x900/logo/Q4_results_earning_today_April_21_Tata_Indraprasta_1745202511548_1792722591091_vcOl_ce92e6fd-987e-41dd-b1d4-8655ac26dc8d_1MTe.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/indian-shares-seen-opening-higher-after-3-session-drop-oil-surge-clouds-outlook-11792722512784.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-23T03:21:44.567734Z"
-    },
-    {
-      "id": "bd7edc54306bb620802eab4d37ad15b5",
-      "title": "Infosys Q2 results, dividend 2026 amount, record date announcement today: Time, preview; buy, sell, hold amid earnings?",
-      "description": "Infosys Q2 results 2026 today: Infosys’ board of directors is scheduled to meet from Thursday, October 22, to Friday, October 23, to review the company’s financial performance for the September quarter of FY27 (Q2FY27). This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/23/1600x900/logo/Infosys_1792723186388_Airg_1792723186553_DrKJ_d05f048d-10b6-460d-8dbb-2ab08b596520_XZeT.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/infosys-q2-results-dividend-2026-amount-record-date-announcement-today-time-preview-buy-sell-hold-amid-earnings-11792721404616.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:44.567599Z"
-    },
-    {
-      "id": "d5bca0ee7719836d66ff0d98a1bec3ca",
-      "title": "RBI asks banks, payment firms to forensically clear tech environments in case of a data breach",
-      "description": "The RBI has asked financial entities to remove management and administrative interfaces from public internet access, enforce multi-factor authentication for administrative access, and restrict access to cloud and backend systems on a least-privilege basis. The measures include auditing source code, repositories, configuration files, client applications and cloud storage for exposed credentials, and immediately rotating and purging compromised credentials.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135130909,imgsize-73308.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-asks-banks-payment-firms-to-forensically-clear-tech-environments-in-case-of-a-data-breach/articleshow/135130909.cms",
-      "type": "news",
-      "categories": [
-        "Banking"
-      ],
-      "pubDate": "2026-10-23T03:21:43.897487Z"
-    },
-    {
-      "id": "93138bcb58373131a179b81cc6b248bf",
-      "title": "SBI weighs data leak impact, alerts cyber cover provider",
-      "description": "SBI may seek a claim under a Rs 1,425-crore cyber insurance policy with Oriental Insurance following a suspected leak of customer data, people familiar with the matter told ET. \"SBI is in the process of notifying the insurer about the claim,\" said a person aware of the development. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135130932,imgsize-142892.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/sbi-weighs-data-leak-impact-alerts-cyber-cover-provider/articleshow/135130932.cms",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:43.897425Z"
-    },
-    {
-      "id": "240fe46f3e0a29fb6a533d9d6ffae1e1",
-      "title": "Stocks in news: Swiggy, Infosys, HPCL, eMudhra, Adani Power, Shriram Finance, Tata Motors and NLC India",
-      "description": "Indian equity markets faced continued downward pressure, marked by persistent selling and negative global indicators. The Nifty 50 index saw a decline, with analysts pointing out critical resistance and support points. Numerous companies disclosed their financial results, showcasing a mix of profits and setbacks for the September quarter. As various firms prepare to announce their quarterly earnings, market participants should.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135123918,imgsize-138806.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-swiggy-infosys-hpcl-emudhra-adani-power-shriram-finance-tata-motors-and-nlc-india/articleshow/135123918.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-23T03:21:43.897259Z"
-    },
-    {
-      "id": "44ec73a05c6143a8f2400bf9a8a0c2b4",
-      "title": "HPCL reports 6% decline in profit for Q2 amidst rising fuel prices",
-      "description": "Hindustan Petroleum Corp has reported a 6% decline in consolidated net profit for the second quarter of FY27. The company returned to profitability in Q2 FY27 after suffering a significant loss in Q1 FY27. Revenue from product sales increased by 26% compared to the previous year's second quarter. Despite the quarterly revenue growth, losses were reported for the first half.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135131574,imgsize-170598.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/hpcl-reports-6-decline-in-profit-for-q2-amidst-rising-fuel-prices/articleshow/135131574.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-23T03:21:43.896707Z"
     }
   ]
 }
