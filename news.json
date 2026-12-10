@@ -1,6 +1,193 @@
 {
   "news": [
     {
+      "id": "88396ceba4e46ce0e448cdb58e0d1816",
+      "title": "Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report",
+      "description": "Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&nbsp;according to the report. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/nvidia_1796751822603_j5Rd_1796751869265_6tgW_ab248042-9d55-4bb8-8ab4-5122e6acef2c_fpxF.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-10T02:22:56.248383Z"
+    },
+    {
+      "id": "f27845adc94d3828ab15c63941e89613",
+      "title": "Payments banks eye bigger role in India's digital banking space",
+      "description": "Airtel Payments Bank's Anubrata Biswas has called for greater deposit flexibility and a sustainable UPI merchant discount rate to unlock the sector's next phase of growth. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/08/1600x900/logo/Anubrata_1796749769801_zoW6_1796749786600_QeKN_a5433ff5-679b-44e7-97a6-94354b671394_Pnkl.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/payments-banks-digital-banks-india-airtel-payments-bank-ceo-biswas-11796749218349.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-10T02:22:56.248202Z"
+    },
+    {
+      "id": "17db01bacea3c087fa33851c78534e42",
+      "title": "When the RBI read Bandhan Bank the riot act",
+      "description": "In 2023, the RBI raised a number of concerns about the working of the first microfinance entity to become a universal bank in India. This excerpt from ‘Faith, Fiefdom and Fall’ goes behind the scenes of that moment, pointing to the fault lines in modern banking. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/shutterstock_2785506199_1796813972888_UBPB_1796813979290_Sn7t_bf9bd246-8cc7-4e1f-98b1-92a8dc83d824_7C1Y.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/bandhan-bank-inside-the-vault-of-a-banking-empire-11796807835721.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-10T02:22:56.247882Z"
+    },
+    {
+      "id": "013dc380797a8a22c41515a585ad0c98",
+      "title": "Tata Sons to tell RBI it plans IPO within 6 months of shareholder approval after failed bid to avoid listing: Report",
+      "description": "Tata Sons plans to list its shares within six months of shareholder approval, Reuters reported. The move follows the RBI's rejection of its deregistration request. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/tata_sons_1796821286578_53Dw_1796821286746_M03K_3e89d472-377a-4dbd-b50b-adb758a64411_cJ8K.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-10T02:22:56.247762Z"
+    },
+    {
+      "id": "e40675c730d8a67e0a64cc82420ddc5b",
+      "title": "Wipro turns to outside talent as growth remains elusive",
+      "description": "Eight of Wipro’s 10 global leadership appointments over the past eight months have been external hires, four of them from Accenture. The hiring marks a departure from CEO Pallia’s earlier reliance on homegrown talent as he looks to reverse a 3-year revenue fall and reposition the firm for the AI era. This key financial update highlights evolving market dynamics, strategic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/Wipro_Reuters_1795082823640_1796833940330_wAe2_1796833940506_fSCB_32f13f1d-58c5-4222-9ea8-ef9ed1b9bb6f_ZRzB.JPG",
+      "fullArticleLink": "https://www.livemint.com/companies/news/wipro-leadership-team-changes-ceo-srini-pallia-11796808686385.html",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-10T02:22:56.247298Z"
+    },
+    {
+      "id": "1af9cbf0e0c3cf1fbb01ed764751f5a9",
+      "title": "SAT directs Sebi to give Jane Street counterparty trade data in partial relief to firm",
+      "description": "The tribunal allowed Jane Street’s appeal in part, ordering Sebi to share missing trade and order-log data and anonymised counterparty details, but denied its broader demand for access to documents from the ongoing investigation. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/SEBI_vs_Jane_Street__Financial_Showdown_1791290336_1796820968194_w9Yr_1796820968306_NbKY_fab6eddf-90d2-47e2-968c-3c60bfbdb076_P96B.png",
+      "fullArticleLink": "https://www.livemint.com/market/jane-street-sebi-case-jane-street-sat-appeal-11796820211441.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-10T02:22:55.631295Z"
+    },
+    {
+      "id": "4be0bc98656f5d410396432eb3c3d056",
+      "title": "US Fed meeting rate hike outcome announcement speech: When and where to watch LIVE in India; check platform, IST timings",
+      "description": "US Fed meeting rate hike outcome announcement speech: The central bank is widely expected to raise interest rates by 25 basis points, taking the target range to 4%-4.25%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/India_US_Fed_1796824416093_qQhB_1796824416227_maMr_9049debf-c071-4c05-8bfa-0e0181e9cdea_OO48.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-rate-hike-outcome-announcement-speech-when-and-where-to-watch-live-in-india-check-platform-ist-timings-11796822086248.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-10T02:22:55.631219Z"
+    },
+    {
+      "id": "bb9acdec5d8bf3394dca139aa96b44e1",
+      "title": "Nifty prediction for tomorrow: Bullish or bearish? Doji candle on chart; check support, resistance, RSI, OI data, PCR",
+      "description": "Nifty prediction for tomorrow by experts: Analysts said that Nifty may remain in consolidation phase for now. Nifty faced a stiff resistance at 26,000 while support is placed at 25,800. Meanwhile, Nifty's daily chart shows that formation of a Doji candle. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/nifty_prediction_december_10_1796826320745_D1vS_1796826335306_2c7f_a1aea1aa-1dab-4335-a837-a46671c951bf_HZa7.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-bullish-or-bearish-doji-candle-on-chart-check-support-resistance-rsi-oi-data-pcr-11796826125815.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-10T02:22:55.631129Z"
+    },
+    {
+      "id": "44900e445b1012a9dbcdd4535392ff1a",
+      "title": "Nifty 50 fell 6% the last time US Fed hiked rates by 25 bps; will Dalal Street see a repeat in December?",
+      "description": "The last time the US Federal Reserve raised interest rates was in September 2026, when it increased its benchmark rate by 25 bps to a range of 3.75%-4%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/Market_Crash_1796838596422_zQof_1796838603462_SxNC_bb48657f-3023-47f3-8fd3-ebd9e5eee454_Fdo3.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nifty-50-fell-6-the-last-time-us-fed-hiked-rates-by-25-bps-will-dalal-street-see-a-repeat-in-december-11796838278467.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-10T02:22:55.630874Z"
+    },
+    {
+      "id": "bada8fc2b5af6ccc06acd395b1a45229",
+      "title": "US Fed meeting: What FOMC rate outcome means for Sensex, Nifty, gold, silver rates in India? Check targets, stop-loss",
+      "description": "US Fed rate hike meeting: Seema Srivastava, Senior Research Analyst at SMC Global Securities, said the 25-bps rate hike was largely priced in by the markets, limiting the immediate negative impact on Indian equities. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/us_hki_1796837849629_QuaF_1796837849752_YJJz_336e228d-5f77-4d2e-9ab1-43c5fc48057f_hCIN.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-what-fomc-rate-outcome-means-for-sensex-nifty-gold-silver-rates-in-india-check-targets-stoploss-11796837085359.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-10T02:22:55.630652Z"
+    },
+    {
+      "id": "79727b3039d1911f130ef6fbccaa320a",
+      "title": "India Inc's profits outrun GDP growth, but now face headwinds",
+      "description": "Lower debt, tighter cost controls and improved efficiencies have helped corporate profit growth move in tandem with GDP growth. But rising costs and uneven demand will now test the strength of this macro cycle. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/8th_pay_commission_faq_money_1796821015130_onrW_1796821015266_G5Ay_5eac20b8-a9fa-436e-8c89-2320c9071bd7_dKvt.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/india-inc-profit-vs-gdp-growth-market-cap-11796808246168.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-10T02:22:55.630430Z"
+    },
+    {
+      "id": "d210a143b9509b1208755554e60a3204",
+      "title": "Asia markets stage relief rally after US Fed rate hike; Sensex, Nifty in focus",
+      "description": "Overnight, the US Federal Reserve lifted its policy rate by 25 bps to a 4.00% to 4.25% range in a unanimous decision and signalled more increases next year. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/Kevin-Warsh_1796866168138_3kmx_1796866168250_P9RF_73c6fa47-5bc1-4a8e-820a-422a20888174_0rXK.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/asia-markets-stage-relief-rally-after-us-fed-rate-hike-sensex-nifty-in-focus-11796865946452.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-10T02:22:55.630184Z"
+    },
+    {
+      "id": "8ebe5800ae194e91cf56549099e7bdf2",
+      "title": "Stocks to buy: 7 bank bets can deliver up to 18% returns in 2027. Own any?",
+      "description": "Nomura has a Buy call on HDFC Bank shares, with a target price of Rs 990 apiece. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136580018,imgsize-151080.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-7-bank-bets-can-deliver-up-to-18-returns-in-2027-own-any/slideshow/136580336.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-10T02:22:55.006990Z"
+    },
+    {
+      "id": "984c520dcc4689f3b3facfec955f9c78",
+      "title": "Investors pile into Adani’s latest retail bond sale on first day",
+      "description": "Adani Enterprises’ latest retail bond issue was oversubscribed on the first day, signalling strong investor demand for the company’s debt offering. The response comes as retail investors look beyond traditional bank deposits for higher returns. The issue also offers Adani another opportunity to tap individual investors and diversify its funding sources, while adding momentum to India’s public corporate bond market.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136590737,imgsize-340698.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-10T02:22:55.006810Z"
+    },
+    {
+      "id": "f23f27237c173f2f92a3d2d11547e774",
+      "title": "Can Synopsys sustain its rally after strong FY27 guidance?",
+      "description": "Synopsys shares surged nearly 7% after strong Q4 earnings, record FY26 revenue and upbeat FY27 guidance. AI-driven chip demand and the Ansys acquisition strengthen its growth outlook. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136583643,imgsize-88710.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-10T02:22:54.412368Z"
+    },
+    {
       "id": "b75d7ae0335797b180338219e310f131",
       "title": "Tata Sons IPO listing: Who are Saurabh Agrawal and Ankur Verma? Meet key men leading the highly-awaited issue process",
       "description": "Tata Sons Group CFO Saurabh Agrawal and Chief Strategy Officer Ankur Verma are in focus as the holding company prepares for its proposed IPO. Both bring around two decades of experience in investment banking, capital markets and corporate strategy. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
@@ -14786,199 +14973,6 @@
         "Earnings"
       ],
       "pubDate": "2026-10-28T03:57:22.412457Z"
-    },
-    {
-      "id": "cb55ca616a14d66baafe843bfb99a3d4",
-      "title": "Tata Consumer Products gains 4% after Q2 show; margin recovery keenly eyed",
-      "description": "Tata Consumer Products share price: JM Financial analysts also expect margin delivery to improve, with full benefits of the price hikes in tea and salt to be seen in Q3FY27. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261027/full-126102700202.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/tata-consumer-products-share-price-gains-4-after-q2-show-margin-recovery-keenly-eyed-126102700202_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:40.577863Z"
-    },
-    {
-      "id": "f04f427d6e01f88b5ccf398380860ba7",
-      "title": "Ather Energy extends rally, EV stock surges 20% in 2 days; here's why",
-      "description": "Ather Energy: Overall, the outlook is positive, with volume growth, Konarc's market acceptance and sustained profitability being the key triggers to watch, say analysts at ICICI Securities. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261027/full-126102700280.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/ather-energy-extends-rally-ev-stock-surges-20-in-2-days-here-s-why-126102700280_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:40.577748Z"
-    },
-    {
-      "id": "763d00bdbc8b67c68f9bddbf5df2b238",
-      "title": "Bharti Airtel share price up 3%; rallies 12% in October, outperforms market",
-      "description": "With expectations of a tariff hike soon after Jio's IPO, Motilal Oswal Financial Services expects strong earnings delivery, which could also lead to potential multiple re-rating for Bharti and JPL. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261027/full-126102700623.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/bharti-airtel-share-price-up-3-rallies-12-in-october-outperforms-market-126102700623_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-27T17:27:40.577480Z"
-    },
-    {
-      "id": "f6dd6044b7d7d8fb5c047a37e985f05b",
-      "title": "Acutaas Chemicals rallies 13%; hits record high on strong Q2 results",
-      "description": "Thus far in the calendar year 2026, Acutaas Chemicals' market price has zoomed 116% compared to a 9.4% decline in the Nifty 500 index. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261027/full-126102700730.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/acutaas-chemicals-rallies-13-hits-record-high-on-strong-q2-results-126102700730_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:40.577318Z"
-    },
-    {
-      "id": "38e0410aac6824656d95355642d7c63d",
-      "title": "HUL Q2 preview: Margins pressures loom as raw material prices continue to rise",
-      "description": "Analysts estimate HUL’s July-September revenue at ₹17,582 crore and net profit at ₹2,784 crore. Higher raw material costs could pressure margins, while price increases may affect volumes.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/27/1600x900/logo/HIND-UNILEVER-STOCKS--0_1753936029330_1753936043931_1793083390646_RoYA_fd03252e-1898-43b2-afbc-1d457a7369e8_JVI0.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/company-results/hul-q2-preview-margin-pressure-raw-material-prices-net-profit-revenue-11793026096043.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:40.039109Z"
-    },
-    {
-      "id": "8d3c9b9173224ab91875401886c64156",
-      "title": "This Tata Group stock jumps 7% today after Q2 results - Is it a stock to buy now? Experts decode",
-      "description": "Year-to-date, the stock is down 15% compared to a 14% fall in the Sensex. On a monthly scale, it is up 5% so far in October, on course to end its two-month losing run. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/27/1600x900/logo/Tata_Consumer_Products_1793082521231_Xtaw_1793082527876_hTEw_2f3e4c69-729f-41da-a55c-b651fdd78d8e_0Npa.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/this-tata-group-stock-jumps-7-today-after-q2-results-is-it-a-stock-to-buy-now-experts-decode-11793081896140.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:39.456519Z"
-    },
-    {
-      "id": "90b352ea0621d3a4a8d493b2e4bd33cb",
-      "title": "Amazon stock target raised by Morgan Stanley, UBS ahead of Q3 results; what are the key catalysts? Know here",
-      "description": "Morgan Stanley and UBS raised their Amazon price targets ahead of Q3 results, citing accelerating AWS growth, AI opportunities and improving efficiency. Their optimism is tempered by rising AI infrastructure spending, which could weigh on free cash flow even as cloud profitability strengthens. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/27/1600x900/logo/DECART-M-A-AMAZON-0_1791810133518_FEZ9_17918101480_1793095686064_gcXA_1793095686260_Sq9c_d5dcdb5d-38de-42a2-b616-70eed354cac6_r3mH.JPG",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/amazon-stock-target-raised-by-morgan-stanley-ubs-ahead-of-q3-results-what-are-the-key-catalysts-know-here-11793095491619.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:39.456351Z"
-    },
-    {
-      "id": "7fe6d71c801aff4406a3b6fdc72d0c86",
-      "title": "OneSource Specialty Pharma shares jump 14% after Q2 results; recover 50% from recent lows",
-      "description": "OneSource Specialty Pharma shares rose nearly 14% after the company reported Q2 revenue growth of 37% year-on-year and adjusted profit after tax of ₹93.7 crore. The company maintained its FY28 targets and expects expanded drug-device combination capacity to support future growth. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/27/1600x900/logo/g92b1058ef85bbd2655821fc2d3158739c3724f0c10b9004fb_1749011574047_1793115396272_Pk1a_09ce85c9-a739-4e66-94fa-976b68ad6af2_jUip.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/onesource-specialty-pharma-shares-jump-14-after-q2-results-recover-50-from-recent-lows-11793115107385.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:39.455718Z"
-    },
-    {
-      "id": "737cd6fce873cc48af62325a104f586e",
-      "title": "Mazagon Dock Shipbuilders shares crash 10% after Q2 net profit tumbles 54%; firm declares Rs 5/share dividend",
-      "description": "Mazagon Dock Shipbuilders shares plunged 10% after the state-owned company reported a 54% year-on-year decline in Q2 FY27 net profit to Rs 344 crore. Revenue from operations fell 16.5% to Rs 2,446 crore, while margins contracted sharply. The company also declared an interim dividend of Rs 5 per share. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135232098,imgsize-56586.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/mazagon-dock-shipbuilders-shares-crash-10-after-q2-net-profit-tumbles-54-firm-declares-rs-5/share-dividend/articleshow/135232098.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812803Z"
-    },
-    {
-      "id": "03b1f5c3674dd359074640ccb65b7a5d",
-      "title": "Larsen & Toubro Q2 Results: Profit surges 33% YoY to Rs 5,202 crore, revenue grows 16%",
-      "description": "L&T Q2 Results: Larsen & Toubro announced significant financial results for the quarter ended September 30, 2026. The company reported a 33% increase in consolidated profit after tax compared to the previous year. Consolidated revenue also grew by 16%, driven by strong performance across various sectors. Additionally, L&T achieved its highest quarterly order inflow and saw substantial international participation.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135233297,imgsize-304848.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/larsen-toubro-q2-results-profit-surges-33-yoy-to-rs-5202-crore-revenue-grows-16/articleshow/135233297.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812619Z"
-    },
-    {
-      "id": "9aa3acb6894044ed120a66a77b7bd1ed",
-      "title": "Tata Capital Q2 Results: Profit jumps 51% to Rs 1,660 crore; NII up 23%",
-      "description": "Tata Capital’s September-quarter net profit surged 51% year-on-year to Rs 1,660 crore, driven by loan growth, higher interest income and lower provisions. Its loan book crossed Rs 3 lakh crore, while improving margins and asset quality strengthened profitability. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135234003,imgsize-173188.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/tata-capital-q2-results-profit-jumps-51-to-rs-1660-crore-nii-up-23/articleshow/135234003.cms",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812534Z"
-    },
-    {
-      "id": "af8a23d38c1be59864cde5fcf771d726",
-      "title": "RIL to announce Q2 results on October 30, board to also consider fundraising",
-      "description": "Reliance Industries will announce its September-quarter results on October 30, alongside considering fundraising through non-convertible debentures. Investors will track performance across O2C, telecom, retail and energy businesses amid share price weakness and market uncertainty. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135237289,imgsize-165538.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/ril-to-announce-q2-results-on-october-30-board-to-also-consider-fundraising/articleshow/135237289.cms",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812285Z"
-    },
-    {
-      "id": "b932df5e9e3c75e54001f063c8f7b8e3",
-      "title": "Tata Capital Q2 net profit rises 51% on higher income",
-      "description": "Tata Capital’s second-quarter net profit rose 51% year-on-year to Rs 1,660 crore, supported by higher interest income and loan growth. Assets under management increased 26% to Rs 3.08 lakh crore, while floating-rate lending adjustments and margin improvement remain key priorities. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135239343,imgsize-53949.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/tata-capital-q2-net-profit-rises-51-on-higher-income/articleshow/135239343.cms",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812134Z"
-    },
-    {
-      "id": "41c1f7a81bf398e0393980b649769ea9",
-      "title": "SBI Life Insurance Q2 Results: Net profit grows 11% YoY to Rs 549 crore",
-      "description": "SBI Life Insurance recorded an 11 percent increase in net profit for the second quarter. The net profit reached Rs 549 crore compared to Rs 495 crore last year. Additionally, the company’s net premium income grew by 8.17 percent to Rs 26,877 crore. This increase in profit and income highlights the company’s strong financial performance in the current fiscal year.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135240500,imgsize-23670.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/sbi-life-insurance-q2-results-net-profit-grows-11-yoy-to-rs-549-crore/articleshow/135240500.cms",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-27T17:27:38.812082Z"
-    },
-    {
-      "id": "a4cfae17af0afdc26384bea5ebe92c6f",
-      "title": "SAIL Q2 Results: Net profit surges four-fold to Rs 1750 crore on higher revenue",
-      "description": "Steel Authority of India Ltd announced a significant increase in consolidated net profit for the September quarter. The company reported a profit of Rs 1,750.47 crore, a substantial rise from the previous year. Revenue from operations also saw growth, reaching Rs 31,997.55 crore compared to Rs 26,704.17 crore last year. Total expenses rose modestly to Rs 29,913.65 crore from Rs.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135240695,imgsize-75540.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/sail-q2-results-net-profit-surges-four-fold-to-rs-1750-crore-on-higher-revenue/articleshow/135240695.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-27T17:27:38.811982Z"
     }
   ]
 }
