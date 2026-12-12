@@ -1,6 +1,197 @@
 {
   "news": [
     {
+      "id": "d866990fd80840ffeb4c08063384c9ec",
+      "title": "Stock Market Close: Sensex gains 765 pts, Nifty settles at 25,922; auto, bank shares shine",
+      "description": "Sensex Today | Stock Market Highlights, Friday: In the broader markets, the Nifty MidCap 100 rose 0.13 per cent, while the Nifty SmallCap 100 fell 0.4 per cent. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261211/full-126121100095.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-12T05:04:44.249582Z"
+    },
+    {
+      "id": "63af140041dd7c9c70af5a40fb000b96",
+      "title": "RIL stock down 9% from Nov high; Brokerages turn cautious; what charts say?",
+      "description": "RIL stock outlook: Om Mehra of SAMCO Securities says that Reliance is testing the supertrend support on the daily chart; with key moving averages indicating at a mixed trend in the near-term. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261210/full-126121000765.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/ril-stock-down-9-from-nov-high-brokerages-turn-cautious-what-charts-say-126121000765_1.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:44.249419Z"
+    },
+    {
+      "id": "fb588138f95a2ce0c89ed8c77d24465b",
+      "title": "Shadowfax Technologies surges 5% on heavy huge volume; zooms 231% since Feb",
+      "description": "The stock price of Shadowfax hit a new high of ₹325.80 on the NSE in Friday's trade, and has now gained 163% against its IPO price of ₹124 per share. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261211/full-126121100409.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231-since-feb-126121100409_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "IPO"
+      ],
+      "pubDate": "2026-12-12T05:04:44.249256Z"
+    },
+    {
+      "id": "cdd61f1dd1f57acf7a00821337395a62",
+      "title": "RIL to pay ₹16,371 crore to settle 13-year ONGC gas migration dispute",
+      "description": "A Supreme Court-mediated settlement ends a 13-year dispute over allegations that Reliance's KG-D6 block extracted natural gas from adjoining ONGC fields, closing a protracted legal battle. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/2-0-126966654-KG-Basin-4C-0_1681893161319_1796968730417_CHPm_d412e23a-6eba-4923-86b7-e70617810dcc_vJv3.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:43.546352Z"
+    },
+    {
+      "id": "580c5a84b716928c35f9993f8f515a27",
+      "title": "RBI cancels registration of 36 NBFCs on December 11 — check full list of affected firms",
+      "description": "The enforcement action comes alongside a separate regulatory push by the central bank to tighten checks on who can buy major stakes or take control of NBFCs. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/INDIA-CENBANK-RATES-0_1797000579445_QjAj_1797000745512_0M68_95af4131-511a-47ce-8a74-1d0c5b551910_PicQ.JPG",
+      "fullArticleLink": "https://www.livemint.com/companies/news/rbi-cancels-registration-of-36-nbfcs-on-december-11-check-full-list-of-affected-firms-11796999864956.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-12T05:04:43.546159Z"
+    },
+    {
+      "id": "d6c2d56f8afd7000273f7b84ad2751d5",
+      "title": "SAT order gives Jane Street fresh ammunition to challenge Sebi’s manipulation case",
+      "description": "The SAT, in an order dated 9 December, directed Sebi to provide Jane Street with missing trade and order log data, along with details of counterparties’ trades, with their names, broker details and permanent account numbers masked. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/INDIA-REGULATION-JANE-STREET-0_1756961189467_1756961200139_1796984586353_W84u_3a84f666-c1ad-44ba-8eb4-b78a98ca5729_OIQE.JPG",
+      "fullArticleLink": "https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-12T05:04:43.546077Z"
+    },
+    {
+      "id": "58fd92ee35e0ec91a1c679cba3322ca0",
+      "title": "OpenAI eyes H1 2027 IPO after Anthropic debut: Can public markets justify its $1.25 trillion valuation?",
+      "description": "OpenAI is targeting an IPO in the first half of 2027, encouraged by recent AI listings. It may need to surpass its $1.25 trillion private valuation, but questions about revenue growth, its consumer-focused business model could complicate its pitch. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/1600x900/logo/openai_ipo_1797045309198_6yvW_1797045337463_Cbh4_0fc3f829-4502-420a-87e2-5dcfd0ad9bc6_VGKJ.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/openai-eyes-h1-2027-ipo-after-anthropic-debut-can-public-markets-justify-its-1-25-trillion-valuation-11797044026277.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-12T05:04:43.545962Z"
+    },
+    {
+      "id": "4e8f85a88c16a07618af0144c5c67123",
+      "title": "Nifty 50 prediction: 28,000 or 30,000 in 2027? ICICIDirect, JPMorgan, Nomura, Goldman Sachs- What top brokerages expect?",
+      "description": "Brokerages expect the Nifty 50 to reach 28,000–30,000 in 2027, citing stronger earnings, resilient domestic demand and possible foreign inflows. After a difficult 2026, forecasts range from a broad market breakout to a selective recovery. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Golden_Bull_and_Rising_Market_Signals_179697696240_1796976972186_tA7M_1796976972577_U58b_fba85915-40e6-4da2-8030-034766f15003_GQWY.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-28-000-or-30-000-in-2027-icicidirect-jpmorgan-nomura-goldman-sachs-what-top-brokerages-expect-11796976213246.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968492Z"
+    },
+    {
+      "id": "83ed8ea47f7a36a6f8629f232a2182a9",
+      "title": "Up 22% in 6 months! ICICI Securities sees 47% more gain in this real estate stock | Should you buy? Target price",
+      "description": "Brigade Enterprises shares fell 1.45% in Friday's trading despite gains of 8.8% over one month and 22.2% in six months. ICICI Securities maintained its Buy rating and ₹885 target price, implying a 47% upside, citing planned launches and expansion of hotel and annuity portfolios. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Brigade_1796979395873_WybF_1796979396651_WZkx_2fddc90e-5b66-47e8-9cc9-d7f638a76f31_k7Ih.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/up-21-in-6-months-icici-securities-sees-47-more-gain-in-this-real-estate-stock-should-you-buy-target-price-11796976549323.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968446Z"
+    },
+    {
+      "id": "620553db126d105c5a8875f84765d56e",
+      "title": "IPO-bound PhonePe's lending business grows 143% to ₹901 crore in H1 FY27: How lending emerged as a new growth engine?",
+      "description": "PhonePe’s lending revenue surged 143% year-on-year to ₹901 crore in H1 FY27, accounting for 18.45% of operating revenue. Loan disbursals climbed across consumer and merchant segments as the company reported its first consolidated net profit and prepared for a proposed 2027 IPO. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/PhonePe_Lending_Growth_with_IPO_Backdrop_179697972_1796979988776_kuzd_1796979989010_XCnc_7c558aac-e38c-490d-9092-1481815242de_QISL.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/ipobound-phonepes-lending-business-grows-143-to-rs-901-crore-in-h1-fy27-how-lending-emerged-as-a-new-growth-engine-11796976951770.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968417Z"
+    },
+    {
+      "id": "4a00f5927e8a2210aee292d4126852ff",
+      "title": "Norges, IFC and others queue up for Svatantra Microfin’s ₹650-crore anchor book",
+      "description": "Top domestic mutual funds, including ICICI Prudential, HDFC Mutual Fund, SBI Mutual Fund, and Nippon Mutual Fund, are alamong those considering participating in the anchor book. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Svatantra_ananya-birla_1796709331425_TVFI_17967093_1796982798612_5E8o_1796982798833_oXiO_94ea4a27-3d89-4dae-aafd-b923e1582dd9_0diE.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/ipo/norges-ifc-and-others-queue-up-for-svatantra-microfin-s-650-crore-anchor-book-11796975555973.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968293Z"
+    },
+    {
+      "id": "eab01c34a896cedab5b7f7a03e1b081e",
+      "title": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
+      "description": "Tata Sons has told the RBI it will meet the IPO listing mandate within 180 days of shareholder approval. Rahul Gandhi calls the move a coerced transfer of control, while Tata Trusts chairman Noel Tata opposes the listing. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Tata_Sons_IPO_Market_Surge_1796994699495_TsUF_1796994706160_7kIi_7c9f1413-3c32-40a5-baaf-dc46c4c6aa5e_Adnd.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968224Z"
+    },
+    {
+      "id": "34a5f457875bb2cdf2ab02ad42c80808",
+      "title": "Pulse of the Street: Nifty defies global sell-off to gain 1% this week but struggles to cross 26,000",
+      "description": "Indian equities rose nearly 1% this week, supported by foreign buying in IT stocks, even as global markets sold off amid concerns over AI spending and interest rates. Sticky inflation and fresh listings could keep the market range-bound. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/The-renewed-investor-interest-comes-in-the-wake-of_1689526550214_1796997655081_wEOE_063ffcfc-9019-4ff9-aa9c-31a86db15309_Ficu.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-nifty-global-selloff-it-stocks-ai-spending-sticky-inflation-fresh-listings-range-bound-11796992685615.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "IPO"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968198Z"
+    },
+    {
+      "id": "983bf7cd4222f1f629cb944bd2086c68",
+      "title": "Nifty fails to hold 26,000 again, but analysts still see a record high if 25,475 holds",
+      "description": "The benchmark has closed above 26000 only once since early Jan as the level has been a technical and psychological hurdle for more than two years and will take time to be decisively breached , say experts&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/INDIA-NSE-12_1790344722_1797000002097_sx4i_1797000002267_OKut_77945cb6-aa6b-429c-9ffa-2e654d6b916a_ngcK.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/nifty-50-support-resistance-levels-axis-direct-outlook-11796984608519.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-12T05:04:42.968067Z"
+    },
+    {
+      "id": "3fa935f705746535fcd3af9496d7582e",
+      "title": "DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027",
+      "description": "DeepSeek is reportedly targeting a $250 billion valuation for its proposed Shanghai IPO, with the Chinese AI startup expected to file listing documents by early February 2027. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136652177,imgsize-16666.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-12-12T05:04:41.800559Z"
+    },
+    {
       "id": "da3d1965aa28717bdcf7b8f9ca02b73a",
       "title": "Reliance slips 3%, trades lower for third day; down 8% thus far in December",
       "description": "At 02:32 PM, RIL was trading 2.9% lower at ₹1,282.90 on the BSE and was the top loser among the BSE Sensex and Nifty 50 stocks on Thursday. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14779,198 +14970,6 @@
         "IPO"
       ],
       "pubDate": "2026-10-29T04:21:15.547792Z"
-    },
-    {
-      "id": "ffa7f4f505c6cb0f71e0f637513f221d",
-      "title": "Jio IPO listing ceremony: Reliance boss Mukesh Ambani in tears as Anant Ambani shares Dhirubhai's inspirational journey",
-      "description": "At the Jio IPO listing ceremony, Anant Ambani recalled Dhirubhai Ambani’s humble beginnings, from a modest home in Chorwad to working at a petrol pump in Aden. His story of ambition moved Mukesh Ambani to tears. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/Mukesh_Ambani_Anant_Ambani_Jio_IPO_listing_1793162565144_3tyS_1793162565314_kR4h_f59baa8d-012a-4479-834a-fb0d6aac6067_E9yV.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/news/jio-ipo-listing-ceremony-reliance-boss-mukesh-ambani-in-tears-as-anant-ambani-shares-dhirubhais-inspirational-journey-11793161434559.html",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:03.905544Z"
-    },
-    {
-      "id": "5e5f6a3f791ff544e609b7c445e77fe9",
-      "title": "‘How proud Mota Pappa would be’: Isha Ambani remembers Dhirubhai, Reliance's 1st public offering | Jio IPO listing",
-      "description": "Isha Ambani recalled Dhirubhai Ambani and Reliance’s 1977 public offering. She credited Jio’s focus on customer value for its reported earnings and thanked investors for their trust. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://i.ytimg.com/vi/gyyOJzU-y70/maxresdefault.jpg?v=6ae18901",
-      "fullArticleLink": "https://www.livemint.com/companies/news/how-proud-mota-pappa-would-be-isha-ambani-remembers-dhirubhai-reliances-1st-public-offering-jio-ipo-listing-11793164669629.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:03.905453Z"
-    },
-    {
-      "id": "b117996898e79bfb4f9b2113b108291f",
-      "title": "Fibe bets on AI as profit doubles ahead of ₹1000+ crore IPO",
-      "description": "Fibe is making artificial intelligence central to its lending model as it prepares for a proposed IPO that could exceed ₹1,000 crore. Its system evaluates more than 27,000 variables, with automated decisions covering 95% of loans.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/Screenshot_2024-01-19_150414_1705656837081_1793187746652_u9y2_b6121b5c-45de-4e01-ae34-d9a935ef9a1d_VvTu.png",
-      "fullArticleLink": "https://www.livemint.com/companies/news/fibe-bets-on-ai-as-profit-doubles-ahead-of-1000-crore-ipo-11793187673629.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-28T17:53:03.905135Z"
-    },
-    {
-      "id": "527bfcd3c6ce9acda52574fed0690fc3",
-      "title": "Jio IPO surge helps Reliance topple Tata as most valuable conglomerate in India",
-      "description": "The surge in Jio Platforms share price on debut powered Reliance Group’s combined market cap past ₹30 trillion and surpassed Tata Group at ₹25 trillion, according to Bloomberg data. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/maxresdefault_1793192908618_ZCZX_1793192917029_BPZL_761e4e19-c349-4233-9b21-6591c17a6bba_RE5G.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/reliance-vs-tata-group-market-cap-jio-platforms-share-price-11793181248458.html",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:03.334330Z"
-    },
-    {
-      "id": "edc3c23d9d5e634729e18710490e3ded",
-      "title": "Top 5 IPOs listing: Jio Platforms IPO vs Hyundai, Paytm, LIC and others | How Reliance company outshone others in gains",
-      "description": "Jio Platforms surged nearly 27% above its issue price on debut, reaching a market capitalisation of about ₹13 lakh crore and becoming India’s second-most valuable company. Its performance defied the weak debut trend among large IPOs. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/maxresdefault_1793192917938_i3oT_1793192925474_NUUZ_dd1f0b38-f3dc-4ee7-b265-8c49824c81dd_qF0C.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/top-5-ipos-listing-jio-platforms-ipo-vs-hyundai-paytm-lic-and-others-how-reliance-company-outshone-others-in-gains-11793186868452.html",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:03.334054Z"
-    },
-    {
-      "id": "41b6578a455a5373794fe463a912d688",
-      "title": "Small-cap stock under ₹50 jumps 7% despite weak trends on Dalal Street; here's why | Target price, stop-loss",
-      "description": "Sudarshan Pharma shares rose 7% on Wednesday after the company migrated from BSE’s SME platform to the NSE main board. Its board is scheduled to review Q2 FY27 results and a potential fundraising proposal on October 29. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/hh_1793188583354_BbWd_1793188590178_mJU5_5de79b14-26c1-4137-be07-389348c176a3_XbuQ.png",
-      "fullArticleLink": "https://www.livemint.com/market/smallcap-stock-under-rs-50-jumps-7-despite-weak-trends-on-dalal-street-heres-why-target-price-stoploss-11793188520488.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:03.334018Z"
-    },
-    {
-      "id": "26449d0100f23f175f3e8e3b43a603e5",
-      "title": "Auto biggies Q2 result compared: Bajaj Auto vs Maruti Suzuki - Who wins the earnings race? Profit, revenue, target price",
-      "description": "Bajaj Auto and Maruti Suzuki shares rose after quarterly results. Bajaj Auto’s profit increased 35.2% and revenue grew 34%, while Maruti Suzuki’s profit fell 26.4% amid higher costs despite a 26% revenue increase and record vehicle sales. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/Bajaj_Auto_vs_Maruti_Suzuki_Stocks_1793192389883_1Owd_1793192402626_H80P_7a4e717e-0455-4373-ae16-736ed6cf7e90_Mef7.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/auto-biggies-q2-result-compared-bajaj-auto-vs-maruti-suzuki-who-wins-the-earnings-race-profit-revenue-target-price-11793192303439.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:03.333917Z"
-    },
-    {
-      "id": "e4a8cb8bd046c21d31c6ceb20cccffc6",
-      "title": "JPL share price: Jio Platforms IPO listing gains explained - How much profit investors made on debut",
-      "description": "Jio Platforms made a strong stock-market debut, closing around 27% above its issue price and becoming India’s second-most valuable company. Check how much investors made. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/maxresdefault_1793199199068_hFH7_1793199205904_MQnj_f23c9dd3-9b71-4072-a997-10397b1e1b3b_JpKw.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/jpl-share-price-jio-platforms-ipo-listing-gains-explained-how-much-profit-investors-made-on-debut-11793194946185.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-28T17:53:03.333844Z"
-    },
-    {
-      "id": "f008de35c8c0798f2ec6c23bec1f6d53",
-      "title": "Vedanta vs Vedanta Aluminium Q2 results 2026 compared: Profit, revenue, EBITDA and debt explained of Anil Agarwal firms",
-      "description": "Vedanta Limited and Vedanta Aluminium both more than doubled their net profits in Q2FY27. Vedanta earned ₹3,650 crore, while VAML reported ₹5,167 crore. Higher commodity prices and production supported results, and both companies reduced debt. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/veagg_1793198683656_zoat_1793198693171_D8xM_2140e7e1-2a39-4ad5-874b-c530c029dff8_DeWq.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/vedanta-vs-vedanta-aluminium-q2-results-2026-compared-profit-revenue-ebitda-and-debt-explained-of-anil-agarwal-firms-11793198556956.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:03.333767Z"
-    },
-    {
-      "id": "adf22349fe4da5afcd8aa770f3da8bd8",
-      "title": "Big Adani stocks Q2 comparison: Adani Ports vs Adani Power vs Adani Green Energy shares; Who delivered beyond estimates?",
-      "description": "Adani Power and Adani Green beat second-quarter FY27 estimates, while Adani Ports reported results broadly in line. Ports offered the strongest outlook, raising its FY27 EBITDA target to ₹26,000–27,000 crore, supported by rising cargo volumes and a healthy debt ratio. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/28/1600x900/logo/afgag_1793208378705_MCNZ_1793208390507_bCl1_ae4c6d9b-e886-40d2-b8a7-29302210c1af_zfZf.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/big-adani-stocks-q2-comparison-adani-ports-vs-adani-power-vs-adani-green-energy-shares-who-delivered-beyond-estimates-11793206502960.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:03.333563Z"
-    },
-    {
-      "id": "6dbc37c28e290f72d2e9d657482dc9ed",
-      "title": "From 104 shareholders to nearly 80 lakh! Jio becomes India's most widely owned stock on listing day",
-      "description": "Jio Platforms has become India’s most widely held listed stock, with 79.6 lakh shareholders following its blockbuster IPO, overtaking Tata Motors Passenger Vehicles, Reliance Industries and Vodafone Idea. From just 104 shareholders before the issue, Jio attracted over 1.38 crore applications and debuted at a market capitalisation of Rs 12.53 lakh crore. This key financial update highlights evolving market dynamics.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135262546,imgsize-290610.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/from-104-shareholders-to-nearly-80-lakh-jio-becomes-indias-most-widely-owned-stock-on-listing-day/articleshow/135262546.cms",
-      "type": "news",
-      "categories": [
-        "IPO",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-28T17:53:02.723883Z"
-    },
-    {
-      "id": "a9778e935ed4079198809bf8e16c0502",
-      "title": "Cholamandalam Investment Q2 Results: Profit surges 41% to Rs 1,630 crore; co plans to raise Rs 5,00O crore via QIP",
-      "description": "Cholamandalam Investment and Finance Company has reported an impressive 41 percent surge in net profit for the second quarter, marking Rs 1,630 crore, up from Rs 1,155 crore the previous year. Their total income significantly increased to Rs 9,367 crore, primarily fueled by rising interest income. Additionally, the company's gross non-performing assets improved to 3.29 percent, signaling enhanced asset quality.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135264678,imgsize-19994.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/cholamandalam-investment-q2-results-profit-surges-41-to-rs-1630-crore-co-plans-to-raise-rs-500o-crore-via-qip/articleshow/135264678.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:02.723758Z"
-    },
-    {
-      "id": "51cc2c1361017d981b9ed7e547fa076f",
-      "title": "Hyundai Motor India Q2 profit falls 24% despite record sales",
-      "description": "Hyundai Motor India’s Q2 FY27 net profit fell 24% to Rs 1,196.2 crore as commodity costs pressured margins. Revenue rose 19% to Rs 20,696.1 crore, supported by record sales, stronger exports and upcoming vehicle launches. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135264974,imgsize-39914.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/hyundai-motor-india-q2-profit-falls-24-despite-record-sales/articleshow/135264974.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:02.723663Z"
-    },
-    {
-      "id": "19d75d32eb51e55e31da6a20d9a8db10",
-      "title": "Satin Creditcare Q2 profit surges over three-fold as asset quality improves",
-      "description": "Satin Creditcare Network reported a more than three-fold rise in consolidated net profit to Rs 176 crore in the second quarter, helped by lower microfinance provisions, portfolio growth and improved asset quality. Its gross NPA ratio improved to 1.9% from 3.5% a year earlier, signalling a recovery from earlier stress. This key financial update highlights evolving market dynamics, strategic corporate.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135272520,imgsize-27066.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/satin-creditcare-q2-profit-surges-over-three-fold-as-asset-quality-improves/articleshow/135272520.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-28T17:53:02.723151Z"
-    },
-    {
-      "id": "01784e4c3b2148cb358679463e8f017b",
-      "title": "Tuborg maker Carlsberg India moves closer to IPO, files updated DRHP for complete OFS issue",
-      "description": "Carlsberg India has filed an updated draft prospectus with Sebi for an IPO comprising 8.64 crore shares, entirely through an offer for sale by existing shareholders. The Tuborg maker could raise up to $700 million, according to earlier reports, as multinational companies increasingly tap India’s equity markets to monetise local businesses. This key financial update highlights evolving market dynamics, strategic.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135265478,imgsize-249700.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/ipos/fpos/tuborg-maker-carlsberg-india-moves-closer-to-ipo-files-updated-drhp-for-complete-ofs-issue/articleshow/135265478.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "IPO"
-      ],
-      "pubDate": "2026-10-28T17:53:02.023411Z"
     }
   ]
 }
