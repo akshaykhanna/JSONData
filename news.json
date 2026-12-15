@@ -1,6 +1,192 @@
 {
   "news": [
     {
+      "id": "43bbbbcbf94daed613917aaaf66e2810",
+      "title": "UltraTech Cement plans $1.5 billion boost as fight with Adani intensifies",
+      "description": "Ultratech Cement, controlled by Kumar Mangalam Birla, plans to add 30 mtpa of cement production capacity across four new sites and nine existing by FY31. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Kumar-Mangalam-Birla_1797263027447_bqNz_1797263027593_WQ3P_39dab193-9de5-4edf-a32f-db7f77d7c778_d10n.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/ultratech-cement-capex-investment-plan-11797262739219.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.688862Z"
+    },
+    {
+      "id": "a0dfbe2883363aa499f56ec15addba5e",
+      "title": "In a first! Inside Air India’s 1st Airbus A350-1000: 79-inch lie-flat beds, privacy doors, 4K screens across 358 seats",
+      "description": "With its extended long-haul range, the A350-1000 is positioned to help Air India operate more direct international routes and reduce Indian travellers' reliance on foreign transit hubs. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Untitled_Design_1797266921907_xdTB_1797266938079_971V_e2cc6cb6-b456-4024-83e1-53895124791f_mm88.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/in-a-first-inside-air-india-s-1st-airbus-a350-1000-79-inch-lie-flat-beds-privacy-doors-4k-screens-across-358-seats-11797266943318.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.688707Z"
+    },
+    {
+      "id": "c3798ba7b0aec64d4e66641be8444592",
+      "title": "Adani’s airline ambitions, SpiceJet’s survival battle: Indian aviation braces for a turbulent 2027",
+      "description": "Adani is exploring an entry into India’s airline business as SpiceJet battles mounting financial and operational troubles, raising the prospect of a risky shortcut into a fiercely competitive sector. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/SpiceJet_Bloomberg_1797262331638_bVts_1797262337584_tgVW_f24bdf3d-c52d-4769-8fbb-63e07fa8cfcd_Mn8x.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/indian-aviation-adani-spicejet-airline-business-2027-11796923331545.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.688414Z"
+    },
+    {
+      "id": "cbb0c5a8734789176bac75374decb0b2",
+      "title": "Aditya Birla Group's UltraTech Cement to spend ₹13779 crore on capacity expansion amid increasing competition with Adani",
+      "description": "UltraTech Cement will invest ₹13,779 crore to add 30 MTPA of grey cement capacity by FY31, taking its domestic capacity to 267.5 MTPA. The phased expansion will span four regions and supplement 32.8 MTPA already scheduled to come online by FY28. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Cement_Giants__Growth_and_Rivalry_1797303702828_dd9b_1797303726992_7Y1f_515bb762-f01b-41fb-b970-4ae7a288aa8f_pkBH.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/aditya-birla-groups-ultratech-cement-to-spend-13779-crore-on-capacity-expansion-amid-increasing-competition-with-adani-11797303529548.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.688364Z"
+    },
+    {
+      "id": "52806f5387bb3cb79b232707db03eef5",
+      "title": "Rentomojo shares surge 52% in 3 months from IPO price; Motilal Oswal initiates Buy, sets target price | What lies ahead?",
+      "description": "Rentomojo shares rose 2% on December 15, gaining 52% over their IPO price of ₹404. Motilal Oswal initiated coverage with a Buy rating and a ₹750 target, citing market leadership, strong growth, profitability and an asset-redeployment model, implying 22% upside from ₹616. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Rentomojo_Shares_Surge_52_1797315606004_joIl_1797315615574_HgTD_33e3bd7e-2dba-4c63-baa0-317e41bd4bbe_9G6G.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rentomojo-shares-surge-52-in-3-months-from-ipo-price-motilal-oswal-initiates-buy-sets-target-price-what-lies-ahead-11797312962349.html",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-15T09:27:57.105555Z"
+    },
+    {
+      "id": "fab86dc87256e5749acba295802a5d4a",
+      "title": "PhonePe’s profit turnaround: How AI, lower ESOP costs, leaner spending are reshaping its financials ahead of IPO launch",
+      "description": "IPO-bound PhonePe’s revenue grew 25% year on year in H1FY27, outpacing a 10% rise in costs. Adjusted EBITDA more than doubled to ₹1,120 crore, while reported EBITDA swung to a ₹475 crore profit, aided by lower ESOP and marketing expenses, automation and technology investments. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/PhonePe_Profit_Turnaround_IPO_Growth_1797318976969_5X9F_1797318982400_3dwa_9db0aff8-6ad3-4a33-9835-61ef2bd9440a_bUeg.png",
+      "fullArticleLink": "https://www.livemint.com/market/ipo/phonepes-profit-turnaround-how-ai-lower-esop-costs-leaner-spending-are-reshaping-its-financials-ahead-of-ipo-launch-11797317417858.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-15T09:27:57.105436Z"
+    },
+    {
+      "id": "5f64ca3a71cce61bfe27285ae6c3a9ac",
+      "title": "Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB | Target, SL",
+      "description": "Nifty 50 fell 1% amid global tensions, high bond yields and foreign outflows, but technical analyst Pabitro Mukherjee remains positive, citing improving momentum and the prospect of a fresh record high. His short-term picks are HDFC Bank, Tata Steel, LIC Housing Finance, Infosys and PNB.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Bullish_Market_Outlook_with_Financial_Icons_179732_1797320895184_vBVX_1797320895343_wmZT_ea73f305-9161-4842-9891-b8dc5674c03f_A9nE.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-for-short-term-bajaj-broking-expert-picks-hdfc-bank-tata-steel-lic-housing-infosys-pnb-target-sl-11797320446567.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.105303Z"
+    },
+    {
+      "id": "28989b69751a44e706845e0558ae67cc",
+      "title": "137% up in 3 years! Multibagger jewellery stock jumps 8% despite Sensex, Nifty 50 fall | Here's why, target, stop-loss",
+      "description": "The jewellery stock opened at ₹298.50 apiece on NSE today, as compared to previous close of ₹280.45 on Monday and touched an intraday high of ₹315.90. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/goldiam_1797321134138_DzFd_1797321134252_m5lx_83447896-28a5-4cad-8b11-07bf2b0b7794_Iaio.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/137-up-in-3-years-multibagger-jewellery-stock-jumps-8-despite-sensex-nifty-50-fall-heres-why-target-stoploss-11797317169708.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-15T09:27:57.105263Z"
+    },
+    {
+      "id": "5a605e0d83d72091a287d13715558dc3",
+      "title": "15% rally in one month! Penny stock Kellton Tech Solutions jumps despite choppy trends on Dalal Street; do you own?",
+      "description": "Kellton Tech Solutions shares rose 6% despite choppy trading on Dalal Street, with the Sensex slipping 0.24% to 84,400 and the Nifty 50 trading nearly flat at 25,930. The stock gained after the company announced the successful deployment of its Optima platform for Kuwait-based Action Energy. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Kellton_Tech_Penny_Stock_Surge_1797323709368_cEyM_1797323743732_s9vV_5d9870cc-b874-43d3-a106-c4fef7f8cbd0_Q2X3.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/15-rally-in-one-month-penny-stock-kellton-tech-solutions-jumps-despite-choppy-trends-on-dalal-street-do-you-own-11797319368903.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-15T09:27:57.104962Z"
+    },
+    {
+      "id": "32787634c7afc97fd86da39acf678be1",
+      "title": "Godrej Properties share price: ICICI Securities raises target, sees 36% upside despite 14% rally - Buy, sell or hold?",
+      "description": "Godrej Properties reported first-half FY27 gross sales bookings of ₹167 billion, up 7% year on year. ICICI Securities expects a strong launch pipeline and improved cash flows to support growth, retaining its Buy rating. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/Godrej_Properties_1797326026473_cSAf_1797326026576_4D5i_7a34dff6-99e2-492b-96de-df7f03adf36c_Kmlk.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/godrej-properties-share-price-icici-securities-raises-target-sees-36-upside-despite-14-rally-buy-sell-or-hold-11797321741644.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:57.104625Z"
+    },
+    {
+      "id": "f251c2cde555d7d4d02faeae49dbf841",
+      "title": "Sebi to drop additional disclosure rules for foreign investors next week: Report",
+      "description": "SEBI is expected to consider ending disclosure requirements for foreign investors at its next board meeting. Introduced in 2023 amid scrutiny of Adani-linked funds, the rules required investors to identify their own investors. The proposal followed equity outflows, though investments returned in November and December. Investor groups support removal, citing costly compliance, while SEBI may still restrict repatriation during investigations.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136720838,imgsize-64182.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-15T09:27:56.511601Z"
+    },
+    {
+      "id": "5107c1f66a69dedfe9f05e06d8ab0f81",
+      "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+      "description": "SEBI is not prioritising longer equity-market hours, citing ecosystem costs and operational demands for participants. Longer sessions could help investors track global markets, but benefits must be weighed against expenses. Sources warned that extended hours could dilute liquidity, weaken price discovery and raise manipulation risks. Sebi said improving cash-market liquidity remains its immediate priority, although activity doubled in three years.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136729151,imgsize-168086.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-15T09:27:56.511447Z"
+    },
+    {
+      "id": "7e31d4e536981de4fc8b8f8ac577dd2f",
+      "title": "Central Bank of India among 3 stocks close crossing below VWAP",
+      "description": "Three Nifty500 stocks closed more than 2% below their respective volume-weighted average prices (VWAP) on December 14, signalling potential weakness, according to StockEdge technical scan data. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136745750,imgsize-85942.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/central-bank-of-india-among-3-stocks-close-crossing-below-vwap/slideshow/136745812.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-15T09:27:56.511340Z"
+    },
+    {
+      "id": "4db919ddab398818f09bf91c63f0f88b",
+      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
+      "description": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths, while warning about infrastructure costs, competition and adoption risks. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136733599,imgsize-115992.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-12-15T09:27:55.948193Z"
+    },
+    {
+      "id": "16b0731e5172adedd3eafa964bdca5f4",
+      "title": "Can Oracle's AI boom sustain its strong revenue growth?",
+      "description": "Oracle posts strong Q2 FY27 results, driven by an 80% jump in cloud revenue and robust AI infrastructure demand, while reaffirming its aggressive investment plans and long-term revenue targets. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136747741,imgsize-6754.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-15T09:27:55.947514Z"
+    },
+    {
       "id": "dd112485dbc530110f4286aa4264b76f",
       "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
       "description": "Nifty 50 has recovered to within 1.5% of erasing its 2026 losses, but rich valuations, earnings growth and state elections could test the rally, despite global banks forecasting double-digit returns. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14781,194 +14967,6 @@
         "Corporate"
       ],
       "pubDate": "2026-10-30T17:42:37.662315Z"
-    },
-    {
-      "id": "ed76e6a488f2a76ec83cf6544f9621f6",
-      "title": "New Trent Chairman: Who is Bahram Vakil? Meet Columbia University LLM holder and co-founder of AZB & Partners",
-      "description": "Trent Ltd. appointed Bahram Vakil as chairman from November 12, replacing Noel Tata, who becomes chairman emeritus on the same day. All we know about Tata's successor. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/29/1600x900/logo/6527b032-fa50-483e-9f19-ef3972fcc19e_1793276344904_B9iB_1793276354865_V1NJ_a7b78119-2aff-4269-942e-c29055571441_j2N0.png",
-      "fullArticleLink": "https://www.livemint.com/companies/people/trent-appoints-bahram-vakil-as-chairman-with-effect-from-nov-12-who-is-he-and-what-to-know-about-noel-tata-s-successor-11793273831485.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:13.272632Z"
-    },
-    {
-      "id": "4b541bf595dc467923f8f71da0f4d3cf",
-      "title": "Asian Paints treads carefully on price hikes as raw material costs squeeze margins",
-      "description": "India’s largest paint maker is wary of passing on the full impact of input cost inflation for fear of dampening demand, even as rising costs erode profitability. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/29/1600x900/logo/ASIAN-PAINTS-RESULTS--0_1793284869415_cM8Z_1793284888153_Vthf_24d74998-2637-4f0d-b4e7-684a34d1542f_GG7K.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/company-results/asian-paints-treads-carefully-on-price-hikes-as-raw-material-costs-squeeze-margins-11793280176342.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:13.272264Z"
-    },
-    {
-      "id": "0cac8ea55235b61348abe38c3d1e4e10",
-      "title": "Tata Group’s November test: Chandrasekaran’s reappointment row and Mehli Mistry’s November 5 hearing",
-      "description": "Noel Tata is questioning N Chandrasekaran’s reappointment process and seeking board records. Separately, former trustee Mehli Mistry has challenged trust governance and Noel’s eligibility, while the trusts dispute his legal standing. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/29/1600x900/logo/tatasons_1793294375400_zUFU_1793294402261_q2fs_0063385e-c6ec-4c36-bd23-adf429a01c46_9IcZ.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/news/tata-group-s-november-test-chandrasekaran-s-reappointment-row-and-mehli-mistry-s-november-5-hearing-11793292372289.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:13.271486Z"
-    },
-    {
-      "id": "29722516ee1d54f51d5b91554227f955",
-      "title": "Avadhut Sathe case: Why ASTA may challenge SEBI order before SAT over ‘grey areas’ in stock-market education rules",
-      "description": "Avadhut Sathe and his academy may appeal to the Securities Appellate Tribunal against SEBI’s order, which found they provided unregistered investment advice and research services.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/29/1600x900/logo/Avafhut_satheaf_1793281321340_pxui_1793281332539_5smr_e46a6142-f723-4d3b-801d-150f3f7e1c8c_joWA.jpg",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/avadhut-sathe-case-why-asta-may-challenge-sebi-order-before-sat-over-grey-areas-in-stock-market-education-rules-11793276521913.html",
-      "type": "news",
-      "categories": [
-        "Indian Finance"
-      ],
-      "pubDate": "2026-10-30T04:21:12.635796Z"
-    },
-    {
-      "id": "1844fd0710de3326dcfc8b4e7d829093",
-      "title": "Stock market outlook: Crude oil prices to FPI inflows - 8 triggers that could reverse trend in Sensex, Nifty 50",
-      "description": "Stock market outlook: The Sensex and Nifty 50 have fallen around 12-13% so far in 2026, remaining under sustained pressure due to a mix of domestic and global factors. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/Indian_stock_market_1793328900192_g5I6_1793328900370_pUny_423dec09-2001-4a13-a575-ff28fd284b70_xxc0.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-crude-oil-prices-to-fpi-inflows-triggers-that-could-reverse-trend-in-sensex-nifty-50-11793327449431.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-30T04:21:12.634882Z"
-    },
-    {
-      "id": "5ca7bb5f68a1894f6ed0d4a49fb18829",
-      "title": "Trent share price: Tata Group stock jumps 6% after Q2 results | Should you buy or sell? Check target, upside",
-      "description": "Trent shares opened at ₹3,018 per share on NSE today, as compared to previous close of ₹2,861.70 on Thursday and touched an intraday high of ₹3,060 on 30 October. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/Trent__1793333597765_CDu5_1793333597938_RpWY_1914bd5b-a4c7-419b-a2ac-f5a1c14541e9_TV4r.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/trent-share-price-tata-group-stock-jumps-6-after-q2-results-should-you-buy-or-sell-check-target-upside-11793332422704.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:12.634713Z"
-    },
-    {
-      "id": "4acd66414782b0e1e7fec8e2ef3123cb",
-      "title": "Why Sterlite Technologies shares hit 5% lower circuit today? Down 9% in 3 days - What's driving the crash? Buy or sell?",
-      "description": "Sterlite Technologies shares fell 9% over three sessions after a recent rally, despite record quarterly revenue, sharply higher profit and a record order book. Investors appear to be booking profits while weighing ambitious growth targets, valuation and execution risks.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/Sterlite_Tech_Stock_Crash_Alert_1793333741545_tZpv_1793333773982_wVzM_d05bfc5e-01c1-491c-9183-8e4b0e10467d_nonK.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/why-sterlite-technologies-shares-hit-5-lower-circuit-today-down-9-in-3-days-whats-driving-the-crash-buy-or-sell-11793333205379.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:12.634618Z"
-    },
-    {
-      "id": "ee21a65028a0ace0201e8247bc15b07a",
-      "title": "Bulls return as Fed rate pause, dip in US yields lift sentiment",
-      "description": "Indian equities experienced a broad recovery as Sensex rose significantly and Nifty surpassed 22,900. This increase followed the US Federal Reserve's decision to keep interest rates unchanged, encouraging investor buying across sectors. While many indices gained, oil prices remained a concern for India's economy due to their elevated levels. Foreign portfolio investors continued to net sell shares, contrasting.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135337202,imgsize-229036.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/bulls-return-as-fed-rate-pause-dip-in-us-yields-lift-sentiment/articleshow/135337202.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-10-30T04:21:12.006634Z"
-    },
-    {
-      "id": "2d5172eaceec425c678895c8a6d6a338",
-      "title": "Suzlon Energy Q2 profit up 1.3%, revenue rises 26%",
-      "description": "Suzlon Energy has announced a 1.3% increase in consolidated net profit for the second quarter of FY27 compared to the previous year. This growth in revenue is attributed to a surge in wind turbine deliveries, resulting in a total of 710 MW delivered in this quarter versus 565 MW from last year. This key financial update highlights evolving market dynamics.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135338430,imgsize-55718.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/suzlon-energy-q2-profit-up-1-3-revenue-rises-26/articleshow/135338430.cms",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:12.006486Z"
-    },
-    {
-      "id": "d2ddfa360f8ec626e88c43648059f45b",
-      "title": "Trent net profit up 25% despite cost pressures and stiff competition",
-      "description": "Tata's Trent retailer reported significant financial success, posting a 25% rise in net profit, which hit ₹468 crore for the quarter ending in September. The company's revenue jumped by 22%, reaching ₹5,873 crore. While geopolitical instabilities and inflation posed challenges, Trent executed strategic sourcing initiatives and expanded its presence by opening 29 new locations, consolidating its portfolio and reflecting.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135339383,imgsize-1916476.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/trent-net-profit-up-25-despite-cost-pressures-and-stiff-competition/articleshow/135339383.cms",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:12.006283Z"
-    },
-    {
-      "id": "42391e5b4473f189ab76f5d35949458a",
-      "title": "Adani Enterprises among 4 Nifty500 stocks showing White Marubozu pattern",
-      "description": "Four Nifty500 stocks that gained over 4% on October 29 featured in StockEdge’s White Marubozu bullish scan, signalling strong upward price momentum during the trading session. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135341527,imgsize-258705.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-among-4-nifty500-stocks-showing-white-marubozu-pattern/slideshow/135341682.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:12.006072Z"
-    },
-    {
-      "id": "9075e8d4943143233844bf9b74bd03e9",
-      "title": "Milky Mist shares in focus after Q2 PAT soars 175%; firm says festive season could create favourable demand",
-      "description": "Milky Mist Dairy Food reported a 175% year-on-year jump in Q2 FY27 net profit to Rs 75 crore, while revenue rose 42% to Rs 1,089.4 crore, driven by higher volumes and strong demand for value-added dairy products. EBITDA margin improved to 15.17% from 13.95% a year ago, aided by operational efficiencies and a favourable product mix.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135341778,imgsize-2100876.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/milky-mist-shares-in-focus-after-q2-pat-soars-175-firm-says-festive-season-could-create-favourable-demand/articleshow/135341778.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:12.006036Z"
-    },
-    {
-      "id": "b97e996c1ed3f0360fa778770a059df7",
-      "title": "Tata Capital among 4 Nifty500 stocks closing above VWAP",
-      "description": "Four Nifty500 stocks closed more than 1.5% above their respective volume-weighted average prices (VWAPs) on October 29, according to StockEdge’s technical scan, indicating that they ended the session above their average traded prices. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135341882,imgsize-298556.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/tata-capital-among-4-nifty500-stocks-closing-above-vwap/slideshow/135342034.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T04:21:12.005988Z"
-    },
-    {
-      "id": "56e75961d9c3f2c35f0437ce7bf23174",
-      "title": "Asian Paints shares in focus as Jefferies, Goldman Sachs, other brokerages cut target prices after Q2 results. Buy, sell or hold?",
-      "description": "Asian Paints shares will be in focus after multiple brokerages cut their target prices despite the company reporting a 7% year-on-year rise in Q2 FY27 consolidated net profit to Rs 1,068 crore. Revenue grew 17% to Rs 9,977 crore, while expenses rose 19%. CEO Amit Syngle cited sharp raw material inflation and supply constraints stemming from geopolitical disruptions as key.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135342271,imgsize-2202090.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/asian-paints-shares-in-focus-as-jefferies-goldman-sachs-other-brokerages-cut-target-prices-after-q2-results-buy-sell-or-hold/articleshow/135342271.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:12.005819Z"
-    },
-    {
-      "id": "398343664bc9ef284c5b5fd96b46e55d",
-      "title": "Suzlon Energy shares fall 4% as Nuvama, others slash target prices after Q2 margins disappoint. What lies ahead?",
-      "description": "Suzlon Energy shares fell after the company reported a 69% year-on-year decline in Q2 FY27 net profit to Rs 394 crore, despite a 26% rise in revenue driven by record wind turbine deliveries. Nuvama said profit and EBITDA missed estimates. The profit decline was largely due to a high base in the year-ago quarter, when Suzlon recognised a one-time deferred.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135342553,imgsize-1988924.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-shares-fall-4-as-nuvama-others-slash-target-prices-after-q2-margins-disappoint-what-lies-ahead/articleshow/135342553.cms",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T04:21:12.005772Z"
     }
   ]
 }
