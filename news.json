@@ -1,6 +1,199 @@
 {
   "news": [
     {
+      "id": "0d6b0fa42184beb0e6b2672e694cba48",
+      "title": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
+      "description": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/3-0-109501714-iStock-510565657-0_1679846147174_1797322431526_bW5q_e0876430-6c2c-4547-b45d-330108485dfe_J7UP.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-12-16T05:33:27.611719Z"
+    },
+    {
+      "id": "3b8bac839e4f4451dbe45e0ce0a277f1",
+      "title": "Deals designed to evade minority votes? Sebi is watching",
+      "description": "Mergers may be looked at closely if companies structure transactions just to avoid minority shareholder votes. According to Sebi chairman Tuhin Kanta Pandey, the regulator is also considering adding more stocks to the futures and options segment. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/INDIA-REGULATION-IPO-0_1765521059293_1765521067099_1797331160400_KZHJ_d9b81693-4380-45a9-bdde-660ccde07739_1X9u.JPG",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/sebi-chairman-tuhin-kanta-pandey-interview-tata-steel-apl-apollo-deal-11797248216669.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-16T05:33:27.050713Z"
+    },
+    {
+      "id": "008f8f201c2c225af2b36df09671f91a",
+      "title": "Rico Auto Industries stock in fast lane: Shares jump 7%, gain 17% in a week; what's driving momentum? | Check key levels",
+      "description": "Rico Auto Industries shares rose 7% on Wednesday, extending a weekly gain of 16.44%, amid optimism about orders, FY27 revenue targets and possible US tariff relief. Despite higher Q2 FY27 revenue, profit fell to a net loss as temporary air freight and other costs squeezed margins. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/Rico_Auto_Industries_Stock_Surge_1797396194809_gInL_1797396199657_ixPc_066e0cc0-d4d1-4a68-84d3-4eb0c0ea4ebe_LxyQ.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rico-auto-industries-stock-in-fast-lane-shares-jump-7-gain-17-in-a-week-whats-driving-momentum-check-key-levels-11797394842941.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-16T05:33:27.050294Z"
+    },
+    {
+      "id": "5adb9c194744bdef8400c4269a7f68d1",
+      "title": "Stock market crash: Nifty 50 dips 125 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags",
+      "description": "Stock market crash: Among the key benchmark indices, the BSE Sensex and the Nifty 50 are down by 0.50%, whereas the Bank Nifty index is down by near 1%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/Stock_market_crash_today_Sensex_Nifty_50_today_1797396985067_t0NK_1797396985239_Px1r_a3c27d90-0042-4dbb-aa8f-16edda9fc8b8_EspE.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-50-dips-125-points-sensex-below-84-000-ril-hcl-tech-infosys-canara-bank-among-major-drags-11797396804840.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:27.050002Z"
+    },
+    {
+      "id": "e9bcdcbd5e59099d3eeb0b5f58b21241",
+      "title": "After 19% fall in a year, small-cap realty stock rises 4% despite fall in Sensex, Nifty 50 | Check stock returns",
+      "description": "Embassy Developments shares opened at ₹51.49 apiece on NSE today, as compared to previous close of ₹50.46 on Tuesday and touched an intraday high of ₹53.35 on December 16. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/realty_1797399054019_VVp8_1797399054117_JNyP_c2e37fc2-fd9d-4d9a-9e1a-72826cb89323_2PGI.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/after-19-fall-in-a-year-small-cap-realty-stock-embassy-developments-rises-4-despite-fall-in-sensex-nifty-50-11797396466049.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-16T05:33:27.049914Z"
+    },
+    {
+      "id": "2b7b8ffd51d995b1eb455c20fef52539",
+      "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
+      "description": "As of December 14, 2026, Nifty 50 had gained 3%, 11% and 10% over one, three and six months, respectively. Reported figures showed five constituents outperforming the benchmark across these periods. Eternal led the cited stocks, rising 11%, 28% and 61%. HCL and TCS gained in each period, while Mahindra and Mahindra and Eicher Motors advanced overall. Monday moves varied.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136748043,imgsize-9102.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:26.475431Z"
+    },
+    {
+      "id": "81997609c43f41cfd91bd1f4cdfc0b78",
+      "title": "Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?",
+      "description": "Motilal Oswal identified ten top-100 companies trading above their own ten-year average price-to-earnings ratios. Torrent Pharma topped the group at 80.8, compared with its historical average of 45.1. Bosch, Divi’s Laboratories and Dr Reddy’s Laboratories were also included, alongside Cummins India, Bharat Electronics, Adani Ports, Grasim Industries and Zydus Lifesciences. Solar Industries completed the ranking, as wealth creators added Rs.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136748330,imgsize-4478.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-bel-among-motilal-oswals-top-10-least-attractive-stocks-do-you-own-any/slideshow/136748517.cms",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:26.475383Z"
+    },
+    {
+      "id": "e76b81c3d8c8a0c7cb764d1cfe2ebf14",
+      "title": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "description": "Motilal Oswal’s ten-stock screen found October 2026 price-to-earnings ratios below each company’s ten-year average. India’s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the Sensex’s 8%. HDFC Bank, Hindustan Zinc and Britannia Industries scored minus 1.8 on valuation; the others were Nestle India, Hindustan Unilever, TCS.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136748560,imgsize-11556.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/slideshow/136748749.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:26.475333Z"
+    },
+    {
+      "id": "1263984736bd42bfe89842bdaa7e8354",
+      "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+      "description": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud risks. Public comments.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136760758,imgsize-146252.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-16T05:33:26.474927Z"
+    },
+    {
+      "id": "ff023f732109c3aa7788cb20772dd776",
+      "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+      "description": "Sebi issued recovery notices demanding Rs 10.3 crore from Avadhut Sathe Academy and its founder for unpaid penalties and interest imposed in October. It warned that failure to pay within 15 days could prompt asset sales, bank account attachment, or arrest and detention. Separately, a Mumbai special court took cognisance of alleged non-compliance with Sebi’s earlier order for Rs 546.17.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136763214,imgsize-17424.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO"
+      ],
+      "pubDate": "2026-12-16T05:33:26.474845Z"
+    },
+    {
+      "id": "e31c6a91559d4054711775b487df4ffa",
+      "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "description": "Jefferies reshaped its India model portfolio by trimming technology exposure and favoring large banks. The brokerage exited five stocks and added LG Electronics, Mahindra and Mahindra, and Emmvee. It cited retail concerns, currency risks, falling commodity prices, and funding costs behind several exits. Consumer and auto additions reflect earnings growth and expected domestic demand, while higher weights in Kotak Mahindra.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136777684,imgsize-22594.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:26.474632Z"
+    },
+    {
+      "id": "9fe50ef72762cab5083a28ea9bca4196",
+      "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
+      "description": "Five Nifty 500 companies, including Abbott India and Bharti Hexacom, have increased their dividend per share every year from 2024 to 2026, rewarding shareholders with steadily rising payouts. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136778013,imgsize-12982.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-16T05:33:26.474582Z"
+    },
+    {
+      "id": "22d1ac046e36b7fa701a686178e3fb8d",
+      "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
+      "description": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma, LG Electronics India, Symbiotec Pharmalab, Maruti Suzuki and Coforge. Fortis Healthcare has the highest projected gain, while Shoppers Stop remains Neutral. Investors should review research.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136778094,imgsize-86616.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-16T05:33:26.474511Z"
+    },
+    {
+      "id": "6faba43be408008330a6556dd2a530da",
+      "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
+      "description": "Indian government bonds rose Tuesday, with benchmark yields easing as crude and Treasury yields softened. Benchmark yield ended at 7.1934%, its lowest in three weeks after shedding six basis points. Brent prices fell amid expected supply surplus, while November inflation reached 6.17%, above RBI's ceiling. The rupee rose 0.2% after India and the United States signed an interim trade agreement.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136759062,imgsize-190570.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-16T05:33:25.929607Z"
+    },
+    {
+      "id": "048d865169d3c60e9746bd8edbb62c53",
+      "title": "Nvidia plunges 50% from high as Huang scrutiny lingers over firm",
+      "description": "Nvidia shares fell Tuesday as reports about CEO Jensen Huang’s conduct and ongoing investigations unsettled investors. The stock closed at $119.18, roughly half its October peak. Lawmakers intensified scrutiny, while export restrictions and control concerns added uncertainty. After delaying its filing, Nvidia submitted the report; analysts still anticipate revenue and profit growth, with some investors viewing the valuation as attractive.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136775999,imgsize-53584.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings"
+      ],
+      "pubDate": "2026-12-16T05:33:25.928989Z"
+    },
+    {
       "id": "43bbbbcbf94daed613917aaaf66e2810",
       "title": "UltraTech Cement plans $1.5 billion boost as fight with Adani intensifies",
       "description": "Ultratech Cement, controlled by Kumar Mangalam Birla, plans to add 30 mtpa of cement production capacity across four new sites and nine existing by FY31. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14775,198 +14968,6 @@
         "Earnings"
       ],
       "pubDate": "2026-10-31T04:00:25.947422Z"
-    },
-    {
-      "id": "c01a2cec23483997dab6765eb02d3972",
-      "title": "Vedanta Oil and Gas shares zoom 18% as Q2 profit rises manifold to ₹746 cr",
-      "description": "Vedanta Oil and Gas reported a net profit of ₹746 crore for the second quarter of FY27, compared with a loss of ₹152 crore in the preceding three months of April-June. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261030/full-126103000595.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/vedanta-oil-and-gas-shares-zoom-18-as-q2-profit-rises-manifold-to-746-cr-126103000595_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T17:42:40.083992Z"
-    },
-    {
-      "id": "dfb0c46a2af53df2d34ed38bfe2fbf41",
-      "title": "Why is VBL down 5% despite Q3 PAT jumps on double-digit volume growth?",
-      "description": "Varun Beverages reported a 13.54 per cent on-year increase in consolidated net profit to ₹830.6 crore for Q3CY2026, driven by double-digit volume growth in India and international markets. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261030/full-126103000823.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/why-is-vbl-share-price-down-5-despite-q3-pat-jumps-on-double-digit-volume-growth-126103000823_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T17:42:40.083735Z"
-    },
-    {
-      "id": "99ae43e8a4b2822386b2ae69b10ce278",
-      "title": "Markets hit 6-month high in Oct on IT rally, Jio Platforms IPO frenzy",
-      "description": "Nifty gains 1.9% in October, led by IT stocks and Jio Platforms' listing, but losses in mid- and small-cap shares expose the narrow nature of the market rally. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261030/full-126103001606.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/markets-hit-6-month-high-in-oct-on-it-rally-jio-platforms-ipo-frenzy-126103001606_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "IPO"
-      ],
-      "pubDate": "2026-10-30T17:42:40.083513Z"
-    },
-    {
-      "id": "7e8484eea2c8e3b5ef83f013da73b866",
-      "title": "Jio Platforms Q2 results: Profit rises 14%; company eyes 340 million mobile broadband users",
-      "description": "International expansion is another focus area, although the company plans to follow a selective, asset-light approach rather than invest heavily in building telecom infrastructure overseas, it said during the call. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/JIOPLATFORMS-INDIA-MARGIN-TRADING-0_1793349843472_RJUD_1793349864185_Jje6_a43dd493-0035-4177-bb88-dffea3fbf70c_qBum.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/company-results/jio-platforms-reliance-industries-q2fy27-results-quarterly-earnings-stock-market-debut-subscriber-additions-11793345497424.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T17:42:39.428468Z"
-    },
-    {
-      "id": "08e640a4b5de5f7ff12e344210d679ab",
-      "title": "Reliance posts 40% rise in quarterly profit",
-      "description": "The company, which operates the world's largest refining complex in western India, has benefited from Brent crude rising about 60% since the Iran war broke out at the end of February. Oil-to-chemicals accounts for more than half of Reliance's revenue. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/INDIA-GUJARAT-SUMMIT-9_1705051231945_1793370919556_yhuE_192eccbf-fd18-49b5-a8de-b795b956ca58_fGvV.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/company-results/reliance-posts-40-rise-in-quarterly-profit-11793370836680.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:39.428426Z"
-    },
-    {
-      "id": "628e3bfcb76176324d3f09fe58b81559",
-      "title": "Reliance Retail Q2 profit falls 24.5%, revenue up 6.4%",
-      "description": "Revenue from operations of Reliance Retail Venture Ltd (RRVL) increased 5.78 per cent to ₹80,220 crore in the September quarter of FY27. It was ₹75,836 crore in the corresponding period of the last fiscal year. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/2-0-445002088-Reliance-Trends-0_1680886563576_1793373559408_0dH8_ada1e358-d48c-4797-93be-7f968232762d_UKsc.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/company-results/reliance-retail-q2-profit-falls-24-5-revenue-up-64-11793373430955.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:39.428353Z"
-    },
-    {
-      "id": "ba133cb102b6f0076b226e4f2094eb85",
-      "title": "NALCO shares: Up 242% in 3 years, is there more rally left in this Navratna PSU? Check Q2 results date, dividend history",
-      "description": "NALCO shares have delivered strong long-term returns despite a recent correction. The board will consider Q2 and first-half FY27 results, along with a possible interim dividend, on November 2, 2026. Ventura has issued a BUY call with a ₹380 target. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/NALCO_Shares__Rally_Ahead__1793349450049_VJBw_1793349466582_0Dgl_915e37f6-0c8e-455a-8aa3-59b159017f02_Lu7q.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nalco-shares-up-242-in-3-years-is-there-more-rally-left-in-this-navratna-psu-check-q2-results-date-dividend-history-11793346545175.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-30T17:42:38.881420Z"
-    },
-    {
-      "id": "794942402a0745a706bfd34949a604ff",
-      "title": "After IPO listing, Jio Platforms Q2 results 2026 announced: Check ARPU, profit, revenue, EBITDA, Subscriber Base details",
-      "description": "Jio Platforms reported a 13.7% year-on-year rise in Q2FY27 net profit to ₹8,389 crore, while revenue climbed 11.4% to ₹40,475 crore. EBITDA grew 16.6% to ₹21,879 crore, and ARPU reached ₹218.8. The company added 9.1 million subscribers. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/Jio_Q2_Results_2026_Announced_1793368922627_4ONx_1793368930171_s1hS_25d12a64-3e72-477a-b474-153beeeb1d19_64Qz.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/after-ipo-listing-jio-platforms-q2-results-2026-announced-check-arpu-profit-revenue-ebitda-subscriber-base-details-11793367854729.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "IPO"
-      ],
-      "pubDate": "2026-10-30T17:42:38.880964Z"
-    },
-    {
-      "id": "90e520d6db29a8571fb37e44d83e4cbf",
-      "title": "Reliance Industries Q2 results 2026: RIL quarterly earnings announced - check profit, revenue, EBITDA",
-      "description": "Reliance Industries reported record quarterly revenue growth in Q2FY27, with revenue from operations rising to ₹3,32,861 crore. Net profit attributable to owners increased 40.64% year on year to ₹25,548 crore, while EBITDA grew 23.9% to ₹62,409 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/sg_1793370994987_l9E7_1793371002147_l84T_c5e090ee-e049-49d4-9883-b146842f6fdc_2iRl.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/reliance-industries-q2-results-2026-ril-quarterly-earnings-announced-check-profit-revenue-ebitda-11793369864628.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:38.880882Z"
-    },
-    {
-      "id": "739e0b55cd521517d34781dcc9fe049d",
-      "title": "RIL, JPL Q2 results 2026 impact: Reliance Industries, Jio Platforms shares in focus on Monday 2 Nov - What to expect?",
-      "description": "Reliance Industries posted record Q2 FY27 profit of ₹29,550 crore, driven by a strong recovery in its oil-to-chemicals business. Jio Platforms reported higher revenue, profit and ARPU, with 542.4 million subscribers.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/10/30/1600x900/logo/Reliance_Industries_1793379356214_VniS_1793379360690_EbSn_4485677f-4a92-44b5-a7e2-4221d55dd22f_trPS.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/ril-jpl-q2-results-2026-impact-reliance-industries-jio-platforms-shares-in-focus-on-monday-2-nov-what-to-expect-11793373081405.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:38.880622Z"
-    },
-    {
-      "id": "64eb47e5efb16af09f87f745cea19216",
-      "title": "Asian Paints’ consolidated profit jumps 7.5% YoY in Q2",
-      "description": "Asian Paints reported a 7.5% year-on-year rise in Q2 consolidated profit to Rs 1,067.6 crore, while net sales grew 16.9% to Rs 9,953.9 crore. Higher raw material costs weighed on margins, prompting further staggered price hikes. The company also declared a dividend of Rs 5.75 per share. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135356862,imgsize-42348.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/asian-paints-consolidated-profit-jumps-7-5-yoy-in-q2/articleshow/135356862.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T17:42:38.191951Z"
-    },
-    {
-      "id": "6e1e1e8f46c5cec82099892365571b6c",
-      "title": "Reliance Retail Q2 Results: Revenue up 6%, but late festive season, digital spends hit profit",
-      "description": "Reliance Retail Q2 Results: The company's gross revenue increased 6.4% YoY to Rs 91,716 crore in Q2FY27, compared with Rs 86,169 crore in the year-ago period. The growth came despite the absence of major festive occasions during the quarter, with the festive calendar shifting to the December quarter. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135366729,imgsize-353764.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/reliance-retail-q2-results-net-profit-falls-24-yoy-to-rs-2611-crore-gross-revenue-rises-6/articleshow/135366729.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:38.191586Z"
-    },
-    {
-      "id": "47e2fe2e1c7d7d32bcf5ecb7bf2c817a",
-      "title": "Record earnings! 5 big takeaways from RIL Q2 results investors should watch for Monday trading",
-      "description": "Reliance Industries reported record Q2FY27 profit of Rs 29,550 crore and revenue of Rs 3.62 lakh crore, driven by strong refining margins and Jio growth. Retail profitability weakened, while declining debt improved the conglomerate's financial position. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135367917,imgsize-349176.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/record-earnings-5-big-takeaways-from-ril-q2-results-investors-should-watch-for-monday-trading/articleshow/135367917.cms",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:38.191514Z"
-    },
-    {
-      "id": "7262e8ae83b0c4f501406a97370205d9",
-      "title": "Syrma SGS reports best-ever quarter; Q2 revenue up 73% to Rs 1,999.5 crore",
-      "description": "Syrma SGS Technology reported an 87.2% increase in consolidated net profit for the quarter ending September 2026. Consolidated revenue increased by 73.2%, reaching a record high of Rs 1,999.5 crore. The company’s exports grew by 91% year-on-year, showcasing strong international demand. Investments are planned in collaboration with Kaga Electronics to enhance the domestic supply ecosystem.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135369732,imgsize-55142.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/earnings/syrma-sgs-reports-best-ever-quarter-q2-revenue-up-73-to-rs-1999-5-crore/articleshow/135369732.cms",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-10-30T17:42:38.191310Z"
-    },
-    {
-      "id": "ca1e28bc352f33304a519e5dbc3ca81d",
-      "title": "Reliance Industries announces fundraising, to raise Rs 15,000 crore through NCDs",
-      "description": "Reliance Industries has approved plans to raise up to Rs 15,000 crore through non-convertible debentures via private placement. The fundraising announcement came with the company's Q2 earnings where it reported a 41% year-on-year rise in net profit to Rs 25,548 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135366327,imgsize-248048.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/bonds/reliance-industries-to-raise-rs-15000-crore-via-ncds/articleshow/135366327.cms",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-10-30T17:42:37.662315Z"
     }
   ]
 }
