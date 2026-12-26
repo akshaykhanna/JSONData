@@ -1,6 +1,187 @@
 {
   "news": [
     {
+      "id": "c28848856fb36c2a40c5b72a4a883fd2",
+      "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+      "description": "Yes Bank shares outperformed a weak broader market after Japan's Sumitomo Mitsui Financial Group indicated it was open to raising its current 25 per cent stake in the lender. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261224/full-126122401174.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T04:35:21.358808Z"
+    },
+    {
+      "id": "7ec441d4cd06049247c96f40b5d24063",
+      "title": "Stocks get Christmas boost from US-China trade truce, dollar firm",
+      "description": "Global stocks rose on Christmas Eve after the US and China extended their trade truce, while sticky US inflation and expectations of higher interest rates supported the dollar. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261224/full-126122401277.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm-126122401277_1.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:21.358772Z"
+    },
+    {
+      "id": "a72532e3ed84839042d4ebd5253312ee",
+      "title": "Depositories roll out unified account statement with bank deposits",
+      "description": "CDSL and NSDL have expanded consolidated account statements to include eligible bank deposits alongside demat and mutual fund investments, subject to investor consent and bank participation. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500273.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T04:35:21.358690Z"
+    },
+    {
+      "id": "b9467e5eb1668cd7aea0d1c9b7902631",
+      "title": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+      "description": "Sebi's move to introduce a unified certification for mutual fund and SIF distributors has doubled monthly registrations, easing an earlier qualification hurdle. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500497.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:21.358654Z"
+    },
+    {
+      "id": "1c390fe8f3096e16b72732f28970af3b",
+      "title": "Does your child qualify for free Anthropic share? Check Trump Account eligibility, birth years and $1,000 federal grant",
+      "description": "Anthropic co-founder Tom Brown and his wife plan to donate nearly 20 million shares for US children born from 2022 through 2026, distributed through Trump Accounts.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Toddler_1798172113377_u73O_1798172118476_U6SV_9c56f48b-b2c6-4b1e-8786-58f7a635c1b1_BCAz.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/does-your-child-qualify-for-free-anthropic-share-check-trump-account-eligibility-birth-years-and-1-000-federal-grant-11798171723611.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:20.668590Z"
+    },
+    {
+      "id": "5af4186df4a7f9003ba9753a88f6faa1",
+      "title": "Maruti Suzuki sees production impact of up to 35,000 units in FY27 due to a fire at its supplier's facility",
+      "description": "In a regulatory filing on December 22, Maruti Suzuki India said, “Based on the current assessment, the impact on Company's production volume for FY 2026-27 is estimated to be a maximum of approximately 35,000 units.”. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Maruti_Suzuki_1798183143872_8Z98_1798183144083_5iK8_1816e6af-14c4-482e-ad66-1fc125c55649_w3eI.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/maruti-suzuki-sees-production-impact-of-up-to-35-000-units-in-fy27-due-to-fire-incident-at-supplier-11798183106878.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:20.668545Z"
+    },
+    {
+      "id": "93fb17e4de65569f3421f491b3c522c2",
+      "title": "Infosys employees remain on bench for months after training, says report; IT giant makes 60 office hours mandatory",
+      "description": "Infosys is reportedly tightening its hybrid-work rules from January 2027, requiring 10 office days per month of at least 6 hours each. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Bench_1798188118794_Ohbh_1798188124626_G6xn_cce8f82f-b190-46ea-b9f3-cdb6e87a4602_0s3z.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/infosys-employees-remain-on-bench-for-months-after-training-says-report-it-giant-makes-60-office-hours-mandatory-11798187739484.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-26T04:35:20.668502Z"
+    },
+    {
+      "id": "3c90f4003bf4d1fb8a82d538e4552a71",
+      "title": "Who is Vinayak Pai? Meet the former Tata Projects CEO at the centre of ₹20.54-crore exit payout controversy",
+      "description": "Pai, who stepped down from Tata Projects on July 31, 2026, had led the engineering and construction company since July 2022. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Vinayak_Pai_with_Tata_Projects_Branding_1798201318_1798201334813_KxjO_1798201334919_cqeG_7206e3fe-7b0d-4b97-a52f-5e11fa7459d5_3kmU.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/people/who-is-vinayak-pai-meet-the-former-tata-projects-ceo-at-the-centre-of-20-54-crore-exit-payout-controversy-11798199903887.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-26T04:35:20.668257Z"
+    },
+    {
+      "id": "273017690b14de362f5d87eb5e40ef75",
+      "title": "Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
+      "description": "UAE's 'Spy Sheikh' exits Trump's crypto venture, giving up a 49% stake in the proposed crypto bank. Here's why the $500 million deal is being unwound. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/im-56940857_1740634541566_1798214800255_YDya_6d878162-c67b-4e88-8852-6527e4b52114_p52v.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/why-is-uae-spy-sheikh-giving-up-49-per-cent-stake-in-trumps-proposed-crypto-bank-heres-what-changed-11798213902914.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T04:35:20.667885Z"
+    },
+    {
+      "id": "c3c21777827df27d2bbcc9c60c30045b",
+      "title": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained",
+      "description": "US markets today: USA Rare Earth shares gained 4.73% to close at $6.10, while MP Materials advanced 3.69% to $41.56. Energy Fuels shares also rose 3.05% to $6.75, as investors continued to assess the changing US-China trade and export-control landscape. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/earth_stocs_1798167079250_1R3o_1798167079362_xm6q_d999b323-4073-4d6f-be6e-d7a9121ada6d_5qER.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/us-markets-today-usa-rare-earth-to-mp-materials-why-rare-earth-stocks-are-rising-amid-santa-rally-explained-11798164545491.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T04:35:20.117906Z"
+    },
+    {
+      "id": "ed63d432486b0d7f1ac91cd56d13f956",
+      "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
+      "description": "Stock of Xerox, a 120-year-old technology company best known for printers and copiers, rose more than 110 per cent over the past five days, according to reports. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Corporate_Growth_and_Cybersecurity_1798170697515_EtzE_1798170702594_tRh2_6cf5b52a-8f3b-4418-b630-65cd242b252b_KcqH.png",
+      "fullArticleLink": "https://www.livemint.com/market/xerox-stock-rises-over-110-how-surge-in-cyberattacks-is-helping-120-year-old-printing-company-11798170185497.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:20.117821Z"
+    },
+    {
+      "id": "e9b52da33b51c150073e8164af8e8afd",
+      "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+      "description": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
+      "fullArticleLink": "https://www.livemint.com/market/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow-11798177918086.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T04:35:20.117710Z"
+    },
+    {
+      "id": "bb2762f10136c37fea2f48a1e8057e02",
+      "title": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+      "description": "Groww parent, Billionbrains Garage Ventures, has become India’s first investment platform to surpass five crore demat accounts. The milestone comes amid rising digital investing and market-share gains. Groww shares have climbed sharply in recent months. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/groww_1798188705111_vRAO_1798188705367_DU85_e0cde355-cbb1-40be-bb2e-117616e760db_oaw9.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T04:35:20.117544Z"
+    },
+    {
+      "id": "4297ab0f4291bb839a55a7b3e3632623",
+      "title": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
+      "description": "Hypersoft Technologies shares surged nearly 24% in a week after the company announced a 1:5 stock split and set December 30 as the record date. The stock hit four consecutive upper circuits, closing at ₹101.68 on December 24. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/stock_split_record_date_1798192419428_jEZ1_1798192419562_Kf0I_1d73a05b-bbb2-4fe0-9758-859a2466d99a_9NAV.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-split-24-return-in-7-days-4-upper-circuits-smallcap-it-stock-on-fire-ahead-of-record-date-do-you-own-it-11798190287153.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T04:35:20.117492Z"
+    },
+    {
+      "id": "38519b53c9fe260c937a26073aa7b894",
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+      "description": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137052309,imgsize-167348.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-26T04:35:18.937318Z"
+    },
+    {
       "id": "305f806760cc0a2566dfe6832e689b87",
       "title": "Sensex crashes 860 pts intraday: What's withholding Santa rally on D-St?",
       "description": "Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14729,190 +14910,6 @@
         "IPO"
       ],
       "pubDate": "2026-11-10T05:55:25.573721Z"
-    },
-    {
-      "id": "d9f3b98f39f0ad5fab29e511f355e94b",
-      "title": "Citi, HSBC turn bullish on India as oil slide, AI rotation lift markets",
-      "description": "The calls come ​after the Nifty surged more than 10% over seven sessions through Friday with foreign ‌investors buying more than $4.1 billion of shares this month. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900222.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/stock-market-news/citi-bullish-on-indian-equities-sees-nifty-at-28-000-by-end-2027-126110900222_1.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-11-09T21:55:13.730051Z"
-    },
-    {
-      "id": "c50937c79c5f03bf816163ba96795487",
-      "title": "Voltas dips 8% in two sessions post Q2 earnings; Emkay retains 'Buy' rating",
-      "description": "Analysts at Emkay retained 'Buy' rating on Voltas with a target price of ₹1,500 as valuations remain attractive and the stock trades near the lower end of the historical range. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900238.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/voltas-dips-8-in-two-sessions-post-q2-earnings-emkay-retains-buy-rating-126110900238_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:13.730003Z"
-    },
-    {
-      "id": "6f25037207f88a4f06dee8922b72e367",
-      "title": "Multibagger stock: Sai Life Sciences surges 9% to record high after Q2 nos",
-      "description": "Sai Life Sciences' consolidated net profit increased by 17 per cent Y-o-Y to ₹98 crore in the September quarter of FY27. Its revenue grew by 23 per cent Y-o-Y to ₹659 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900299.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/multibagger-stock-sai-life-sciences-surges-9-to-record-high-after-q2-nos-126110900299_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:13.729899Z"
-    },
-    {
-      "id": "5e6f260b97184e9ca8f8f1bb5e679f23",
-      "title": "IRB Infra share price climbs 7% as toll collections boost Q2 earnings",
-      "description": "IRB Infra share price target: MOFSL has retained its earnings estimates and reiterated a 'Buy' rating on IRB Infra stock, with a target price of ₹22. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900539.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/irb-infra-share-price-climbs-7-as-toll-collections-boost-q2-earnings-126110900539_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:13.729651Z"
-    },
-    {
-      "id": "f4a7f1be40f5c809f05036dc8cb5a7d1",
-      "title": "Data Patterns shares zoom 9% post Q2 show, nearly double from Jan lows",
-      "description": "Data Patterns posted a profit after tax (PAT) of 21.97 crore in Q2 FY27 as against 49.19 crore in Q2 FY26, a reduction of 55.3 per cent year-on-year (YoY). This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900563.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/data-patterns-shares-zoom-9-post-q2-show-nearly-double-from-jan-lows-126110900563_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:13.729532Z"
-    },
-    {
-      "id": "45b6927232b5e728ec2a6a078d299d08",
-      "title": "Welspun Corp, JSW Steel, SAIL, NMDC to Tata Steel: Which metal stock to buy in Samvat 2083? Experts' views, targets, SL",
-      "description": "Samvat 2083 stock picks: Experts believe selecting the right metal stock depends on your investment goal: capital appreciation &amp; volume growth, dividend yields, or structural outperformance. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Samvat_2083_stock_picks_SAIL_Tata_JSW_Steel_NMDC_1794211222645_nPLY_1794211222778_Zpbs_4c333a87-54b3-4d99-9998-ff035baa3c31_332y.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/welspun-corp-jsw-steel-sail-nmdc-to-tata-steel-which-metal-stock-to-buy-in-samvat-2083-experts-views-targets-sl-11794209957357.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-11-09T21:55:12.440249Z"
-    },
-    {
-      "id": "bbeada1084dd53e479309a70d025b0d9",
-      "title": "Winter is coming! Voltas delivers strong Q2 results. Should you buy the Tata Group AC maker as cold winds rise?",
-      "description": "Voltas shares rose 2.5% after Q2 FY27 net profit increased 51.4% year on year to ₹47.71 crore and revenue grew 15.3% to ₹2,706.57 crore. Room air conditioners led growth, while project revenue fell. Brokerages differed on the stock, with target prices ranging from ₹1,160 to ₹1,500. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Voltas_Q2_Results_Should_You_Buy_1794220437292_LQIS_1794220441055_UEkf_bfd5801c-7397-4340-af69-50f8c65dffa2_AOIb.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/winter-is-coming-voltas-delivers-strong-q2-results-should-you-buy-the-tata-group-ac-maker-as-cold-winds-rise-11794212915132.html",
-      "type": "news",
-      "categories": [
-        "Earnings",
-        "Corporate"
-      ],
-      "pubDate": "2026-11-09T21:55:12.440061Z"
-    },
-    {
-      "id": "5e1c96bd3be519c968796ff244e651dc",
-      "title": "Top PSU stock to buy: Brokerage sees 50% upside! Gujarat Energy shares gain 2% as profit surges 26% - Check target price",
-      "description": "Gujarat Energy shares rose nearly 2% after the company reported a 21.9% year-on-year increase in second-quarter net profit to ₹639.27 crore. Motilal Oswal maintained its Buy rating and ₹325 target price, citing strong gas distribution growth and other business strengths. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Top_PSU_Stock_to_Buy_1794221170478_uQAn_1794221183022_h5PG_4c380980-0f6e-4993-a050-740a744c1843_1jU9.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/top-psu-stock-to-buy-brokerage-sees-50-upside-gujarat-energy-shares-gain-2-as-profit-surges-26-check-target-price-11794218975640.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:12.440009Z"
-    },
-    {
-      "id": "4d55fa56948254931893a6022169fd98",
-      "title": "700% return in 5 years: KP Energy share price rallies 20% to hit upper circuit ahead of Q2 results 2026- Check details",
-      "description": "KP Energy shares surged 19.99% to ₹204.95 on Monday, hitting the upper circuit as trading volume rose more than tenfold ahead of the company’s Q2 FY27 results. Its board is scheduled to review the results on November 13. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/KP_Energy_Upper_Circuit_Surge_1794226645644_MOfm_1794226652717_xOYt_bbe32603-c64c-41cd-8d72-d1c9c4bd491c_rEUZ.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/700-return-in-5-years-kp-energy-share-price-rallies-20-to-hit-upper-circuit-ahead-of-q2-results-2026-check-key-detai-11794223729241.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:12.439820Z"
-    },
-    {
-      "id": "d24a23aca6eafd968e9f01eb9b91abc5",
-      "title": "Top 3 stocks to buy this week: Union Bank, Ather Energy, Laurus Labs by market expert; check stop-loss, target price",
-      "description": "Indian benchmarks rose to their highest levels in over eight months, with the Nifty gaining 0.23% and Sensex 0.13%, as crude prices eased. Markets close Tuesday for Diwali. Analyst Chandan Taparia recommended Union Bank of India, Ather Energy and Laurus Labs, citing bullish technical signals. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Chandan_Taparia_1788834234050_af1895d2-d413-4eaa-9_1794226812128_xhR4_1794226812355_DWei_844a979c-60e0-4857-b7da-0920281ecf71_OBtw.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-this-week-union-bank-ather-energy-laurus-labs-by-market-expert-check-stop-loss-target-price-11794224157187.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Banking"
-      ],
-      "pubDate": "2026-11-09T21:55:12.439759Z"
-    },
-    {
-      "id": "905309841fe477872f7d02be0e25721a",
-      "title": "Eternal shares rebound over 70% from March lows, emerge as top Nifty 50 recovery stock; what drove the rally?",
-      "description": "Eternal shares have rebounded 71% from their March low, making the company a standout Nifty recovery story as Swiggy struggles. Growth is supported by Blinkit’s expanding store network, rising order value and six consecutive quarters of improving margins. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Zomato_1794235532221_ZLW5_1794235542101_d0wf_b7e27adb-f828-4056-8ba4-54bbc7871167_bzrW.png",
-      "fullArticleLink": "https://www.livemint.com/market/eternal-shares-rebound-over-70-from-march-lows-emerge-as-top-nifty-50-recovery-stock-what-drove-the-rally-11794234112702.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-11-09T21:55:12.439504Z"
-    },
-    {
-      "id": "4cff3c7293a00119faca2d39cad394db",
-      "title": "Wall Street bounces back from AI sell-off, Nasdaq rallies over 3%, but Nvidia plunges 9% on Jensen Huang controversy",
-      "description": "US stocks rebounded Monday after their worst weekly performance in nearly two years, with the Dow, S&amp;P 500 and Nasdaq rising as lower oil prices and bargain-buying lifted sentiment. Investors turned their attention to upcoming inflation data and earnings from AI-related companies. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/US_markets_2_1794238847877_EeEk_1794239119776_aQyI_08e751d9-67f8-4c17-a541-68f1a1cd87ce_dNX0.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/wall-street-bounces-back-from-ai-sell-off-nasdaq-rallies-over-3-but-nvidia-plunges-9-on-jensen-huang-controversy-11794238373887.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:12.439453Z"
-    },
-    {
-      "id": "5393cf1faa91b794e519618e515d6172",
-      "title": "Citi bullish on Indian equities, sees Nifty at 28,000 by end-2027",
-      "description": "Citi Research projects that India's benchmark Nifty 50 index could hit 28,000 points by the end of 2027. This forecast is based on strong earnings prospects and falling oil prices. Recent foreign portfolio investor activity has contributed significantly to the positive sentiment in the equity market. Additionally, lower oil prices could improve macroeconomic conditions and reduce inflation rates in India.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135671094,imgsize-5097832.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/citi-bullish-on-indian-equities-sees-nifty-at-28000-by-end-2027/articleshow/135671094.cms",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Earnings"
-      ],
-      "pubDate": "2026-11-09T21:55:11.859485Z"
-    },
-    {
-      "id": "1f4062bdc204c63bcf1d40b6efacbb5c",
-      "title": "MakeMyTrip's India arm gets Sebi nod to float IPO",
-      "description": "MakeMyTrip's India subsidiary, MMT India, has received approval from Sebi for an initial public offering. This approval follows a confidential filing of draft papers made in July. The IPO will involve the sale of equity shares by MakeMyTrip and its subsidiary, ibibo Group Holdings. Proceeds from the sale are expected to enhance the cash position of the parent company.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135675673,imgsize-161064.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/ipos/fpos/makemytrips-india-arm-gets-sebi-nod-to-float-ipo/articleshow/135675673.cms",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-11-09T21:55:11.283379Z"
-    },
-    {
-      "id": "874196ff64f04496a005aa7d6ce492f3",
-      "title": "RBI's $239 bn forward dollar position to limit rupee gains despite FPI inflows: Report",
-      "description": "The Reserve Bank of India currently has a net short position of USD 239 billion in the forward market, which may hinder the rupee's ability to strengthen, even as foreign portfolio investor inflows improve. This influx could potentially be managed by the Reserve Bank, capping any gains for the rupee against the US dollar. This key financial update highlights evolving.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135678171,imgsize-73568.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/forex/rbis-usd-239-bn-forward-dollar-position-to-limit-rupee-gains-despite-fpi-inflows-report/articleshow/135678171.cms",
-      "type": "news",
-      "categories": [
-        "Banking"
-      ],
-      "pubDate": "2026-11-09T21:55:11.283331Z"
     }
   ]
 }
