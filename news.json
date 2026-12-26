@@ -1,6 +1,187 @@
 {
   "news": [
     {
+      "id": "54c6de1e111be418f243daf101e26d5f",
+      "title": "Karur Vysya Bank briefly suspends services on mobile banking app; restores later | What customers should know",
+      "description": "Karur Vysya Bank briefly suspended its DLite mobile banking app as a precaution after detecting suspicious activity originating from certain IP addresses. The lender said the identified IPs were blocked, services have been restored and no further suspicious activity has been detected. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Karur-Vysya_Bank_AI_image_1798263935803_EQcO_1798263936040_sbdt_e1b2c74c-4013-4240-9dad-252bf7b83fa4_ku8m.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/karur-vysya-bank-briefly-suspends-services-on-mobile-banking-app-restores-later-what-customers-should-know-11798263541319.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T17:18:10.738309Z"
+    },
+    {
+      "id": "8cb9bf4f10aa919eb603466fa1774a18",
+      "title": "Bharat Forge beats Tata and L&T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment’",
+      "description": "A Bharat Forge-led consortium with BEML and Data Patterns has been selected as the lowest bidder for India’s ₹15,000 crore AMCA programme.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/fighter_jet_1798273601587_HkB4_1798273602182_npzK_7747f815-c26f-4213-a9a4-bcdea4c4b9b9_LGBm.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-26T17:18:10.738027Z"
+    },
+    {
+      "id": "96aa2b4d26bf61d6be9e461e5e3f800b",
+      "title": "Bank of Maharashtra’s ₹92 cr cyberattack: What's Pune auto driver’s connection to case? Details here",
+      "description": "During the investigation, Pune police found that an auto-rickshaw driver in the city was allegedly offered money in exchange for access to his bank account, according to a report. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Bank_of_maharashtra_1798276278810_HmVP_1798276278970_QtKk_d80ef1c6-c45c-4558-837d-093338d76a1f_7g3c.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/bank-of-maharashtra-rs-92-crore-cyberattack-what-pune-auto-driver-s-connection-to-case-details-how-fraud-happened-11798276203534.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T17:18:10.737976Z"
+    },
+    {
+      "id": "55f5c3f442d3d0c370d15e067e03d118",
+      "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
+      "description": "Masayoshi Son’s $500 billion US data centre ambition faces a funding hurdle as SoftBank puts SB Energy’s IPO plans on hold amid rising debt costs. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/softbank_1798283916153_TqdH_1798283916360_0bPY_c48ef318-56d6-47c6-a145-1b3f421168f7_OaGG.png",
+      "fullArticleLink": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "IPO"
+      ],
+      "pubDate": "2026-12-26T17:18:10.737899Z"
+    },
+    {
+      "id": "c99c1935144bb18444d3900a236095bd",
+      "title": "The near 94,000-crore cushion to India's FPI sell-off",
+      "description": "While FPIs sold a net ₹2 trillion worth of shares on stock exchanges through 24 December, they invested ₹93,882 crore through the primary market and other routes. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Q4_results_earning_today_April_21_Tata_Indraprasta_1745202511548_1798200721525_Sx8C_4e968174-cb4e-4fb8-ac56-0457d370aa0e_qnON.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T17:18:09.989508Z"
+    },
+    {
+      "id": "5e3568f1801599ce6ed67d7b10c12bd6",
+      "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+      "description": "US markets: AI stocks have experienced heightened volatility in December as investors reassess semiconductor valuations, AI infrastructure spending, geopolitical risks and the sustainability of demand for advanced computing chips. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/Which_AI_stock_1798186472236_OLe8_1798186472417_RLiR_8de420ce-7e0d-410f-ad5a-d2e40d89d93b_w86p.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/us-markets-today-anthropic-vs-nvidia-vs-broadcom-vs-amd-which-ai-chip-stock-to-buy-amid-santa-rally-experts-views-11798184828695.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T17:18:09.989455Z"
+    },
+    {
+      "id": "9cdd3e835cc3b4a721a26fddaa0fde55",
+      "title": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside",
+      "description": "Broadcom is gaining Wall Street and investor support as demand for custom AI chips grows. Michael Burry bought shares and long-term options after exiting Nvidia, while JPMorgan, Jefferies and Bernstein points to the company’s potential. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/broadcom_1798250094383_P34X_1798250109993_etyY_7f81f4ec-1827-4d03-93ac-42b36e019889_hK03.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/us-markets-michael-burry-dumps-nvidia-for-broadcom-in-2027-why-jpmorgan-bernstein-and-jefferies-see-upside-11798248141171.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T17:18:09.989407Z"
+    },
+    {
+      "id": "dc497bb556e2eb494b0080d7dae4c753",
+      "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
+      "description": "AI-driven cyberattacks are increasing demand for cybersecurity services, creating a potential growth opportunity for Wipro and HCLTech. Cybersecurity accounts for an estimated 10% of Wipro revenue and 8% of HCLTech revenue, though neither reports it separately.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/cyberattacks_1798273752884_0bAF_1798273753216_ezJl_eaf0e073-742d-46b8-bb96-3180624972cb_JATk.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988994Z"
+    },
+    {
+      "id": "d761aada72bd94ce4b5ebb76486f1719",
+      "title": "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
+      "description": "High dividend paying stock: Maharashtra Scooters name has been changed, with effective from October. Maharashtra Scooters new name is now Bajaj Nivesh. The company has already paid dividend on two occasions in 2026, aggregating to ₹220 per share. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/maharashtra_scooter_name_change_1798276788194_e1FS_1798276793572_JdoO_a697fbfb-4c4d-4248-a19f-4e6a5b018b65_xsgV.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988940Z"
+    },
+    {
+      "id": "f2d494b4f0cbf7a0cb3d31590f1575bf",
+      "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+      "description": "TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL have paid dividends every year for the past decade. Payout amounts varied, with several state-run companies distributing dividends multiple times annually. The stocks recorded mixed one-year performance. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Fghhhhh_1798278364990_XuBK_1798278378506_9rRt_c51d746e-4614-486a-b378-0890cd2f5355_97Zf.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988871Z"
+    },
+    {
+      "id": "336fd23121569a4c16eaafa20959aad4",
+      "title": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
+      "description": "Reliance Industries plans to acquire a 52.86% stake in Hathway Cable and Datacom through an inter-se transfer of up to 93.57 crore shares from three promoter-group entities.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Relaince_1798284023438_IpDj_1798284033180_LzHX_baf6e82d-f7ab-4f68-acec-826d7eb6a611_ax6U.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988803Z"
+    },
+    {
+      "id": "06084dd0be65bea9ddd4c5ac08cfd4e4",
+      "title": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
+      "description": "Archean Chemical shares have gained nearly 32% in a month. JM Financial expects a recovery in bromine production, growth in derivatives and steady industrial salt performance to lift EBITDA 2.7 times from FY26 to FY29. The brokerage rates the stock Buy with a target price of ₹700. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/archean_chemical_1798290936102_2Okj_1798290936566_b4EO_3594120a-f412-4a0f-8479-d862b5839735_Ab6S.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988602Z"
+    },
+    {
+      "id": "fdf0d63d5bb450ece0f69745524516ab",
+      "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
+      "description": "Stylam Industries will split each ₹5 share into five ₹1 shares. The record date has been revised to January 8, 2027. The stock closed at ₹3,225.70 on Thursday and has gained 206% over five years. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/stock_split_1798293634466_WSbW_1798293634603_Dekf_75dff341-1857-4835-8d27-8a7404bff84d_aCtr.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988455Z"
+    },
+    {
+      "id": "496f506f395bd70a335069bcc4780cac",
+      "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+      "description": "India's forex reserves fell to $700.87 billion as a $2.1 billion decline in gold holdings outweighed gains in foreign currency assets. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/forex_1798302026451_NaV0_1798302026659_lqMy_dac814be-4c33-4281-8601-8d9f9f26fbc2_5azP.png",
+      "fullArticleLink": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-26T17:18:09.988370Z"
+    },
+    {
+      "id": "9b294606d081069c2c607de9d448c50e",
+      "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+      "description": "Nifty ended the truncated week lower, losing 448 points as resistance near record highs continued to limit gains. The index closed near its weekly low, while India VIX fell 5.45 percent to 12.66 despite market weakness. Analysts identify resistance at 25,750–26,000 and support around 25,000, with a break below that level risking further declines. This key financial update highlights evolving.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137056695,imgsize-172442.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-26T17:18:09.314753Z"
+    },
+    {
       "id": "c28848856fb36c2a40c5b72a4a883fd2",
       "title": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
       "description": "Yes Bank shares outperformed a weak broader market after Japan's Sumitomo Mitsui Financial Group indicated it was open to raising its current 25 per cent stake in the lender. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
@@ -14727,189 +14908,6 @@
         "IPO"
       ],
       "pubDate": "2026-11-10T19:17:37.453827Z"
-    },
-    {
-      "id": "d6468871a54055da711beda96b5ed0c0",
-      "title": "Jubilant FoodWorks dips 5% post Q2, but brokerages remain firm; here's why",
-      "description": "MOFSL said it remains positive on Jubilant Food's medium-term outlook, supported by 5-7 per cent LFL growth potential, strong Popeyes momentum, and healthy international performance. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900280.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/jubilant-foodworks-share-price-dips-5-post-q2-but-brokerages-remain-firm-here-s-why-126110900280_1.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-10T05:55:27.997705Z"
-    },
-    {
-      "id": "4acd9169b419bd5d5d3b48f7b3488c80",
-      "title": "ZEEL extends gains, rises 11% in 2 days as board to mull buyback, dividend",
-      "description": "ZEEL settled with a bullish reversal candlestick pattern on its weekly charts, signalling a potential relief rally toward the 80 mark in the near term, show tech charts. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261109/full-126110900445.jpg",
-      "fullArticleLink": "https://www.business-standard.com/markets/news/zee-entertainment-share-price-extends-gains-rises-11-in-2-days-as-board-to-mull-buyback-dividend-126110900445_1.html",
-      "type": "news",
-      "categories": [
-        "Indian Finance"
-      ],
-      "pubDate": "2026-11-10T05:55:27.997594Z"
-    },
-    {
-      "id": "4b688924cb90c08cd3e2b36ed3ba872b",
-      "title": "Hindustan Coca-Cola IPO filings reveal Thums Up is outperforming Coke across 10 key Indian states",
-      "description": "Coca-Cola bottler Hindustan Coca-Cola Holdings has filed for an IPO, structured entirely as an offer for sale. The company serves around 1.7 million retail outlets and sells 41 beverages across three categories. Coca-Cola holds 60% of HCCH, with Jubilant Beverages owning the remaining 40%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/cola_1794214717284_VeIp_1794214732609_mXSZ_cd2e6014-f39d-428c-a39d-0cfa142cda3c_sdMR.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/news/hindustan-coca-cola-ipo-filings-reveal-thums-up-is-outperforming-coke-across-10-key-indian-states-11794214255906.html",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-11-10T05:55:27.337389Z"
-    },
-    {
-      "id": "00dd323ac47bd44d86a0cab33aa9a1fd",
-      "title": "Leak, conflict and loss of arbitration: inside a Tata Power Mumbai FIR",
-      "description": "Tata Power has accused an arbitrator and former employees of undisclosed ties and leaking confidential data in its dispute with Kleros Capital. The allegations follow a Singapore ruling awarding Kleros $490 million plus interest, and an order to seize shares in two Tata Power arms. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/3-0-78278184-tata-ki4C--621x414-LiveMint-0_1679797254384_1794233272914_WxeH_921f5643-3aa6-4c90-9f46-4137e009b091_3iv9.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/tata-power-arbitrator-russia-trips-claimant-11794224233257.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "Corporate"
-      ],
-      "pubDate": "2026-11-10T05:55:27.336898Z"
-    },
-    {
-      "id": "440dbc6e21bdfe22ba74d2bb43fa89ec",
-      "title": "Anthropic sends out $69.3 billion IPO details, then retracts, tells banks they will update new figures",
-      "description": "Anthropic reportedly circulated and then retracted details of its planned IPO, including a proposed sale of 867 million shares at $70 to $80 each. The company said the pricing information was inaccurate and would be updated. Investors have discussed valuations of $1.1 trillion to $1.3 trillion. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/10/1600x900/logo/Anthropic_1794280270645_QE81_1794280280674_2rjp_0a2ebe1d-b803-48a3-a850-b053f518cd5f_8RiV.jpg",
-      "fullArticleLink": "https://www.livemint.com/companies/news/anthropic-sends-out-69-3-billion-ipo-details-then-retracts-tells-banks-they-will-update-new-figures-11794280119925.html",
-      "type": "news",
-      "categories": [
-        "Banking",
-        "IPO"
-      ],
-      "pubDate": "2026-11-10T05:55:27.336728Z"
-    },
-    {
-      "id": "03c8b4545d5ce7adbe583aeeb3d10417",
-      "title": "Three workers die at Tata iPhone factory in Tamil Nadu's Hosur",
-      "description": "The deaths are the latest incident to affect Apple's iPhone supply chain in India, where Tata Electronics accounts for roughly 40% of iPhone assembly and Foxconn makes up the rest. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/10/1600x900/logo/TATA-ELECTRONICS-INCIDENT-0_1794287708956_5XB9_1794287722822_0NuR_a88f0785-186e-428b-b388-e651856dc5e0_WfsN.JPG",
-      "fullArticleLink": "https://www.livemint.com/companies/news/three-workers-die-at-tata-iphone-factory-in-tamil-nadus-hosur-11794287606590.html",
-      "type": "news",
-      "categories": [
-        "Corporate"
-      ],
-      "pubDate": "2026-11-10T05:55:27.336515Z"
-    },
-    {
-      "id": "2478847de2073b1bb3763b97bfea938e",
-      "title": "IREDA shares jump 7% despite 20% fall in one year on high trading volume | Check target, stop loss, stock performance",
-      "description": "IREDA shares opened at ₹111.62 apiece on the NSE, against their previous close of ₹111.46, and climbed to an intraday high of ₹119.58, marking a gain of around 7.3% from the previous closing price. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/IREDAA_1794216705060_3ad0_1794216705174_NJo0_ba8dcbad-7fff-4268-a67f-874529a890d1_vYJP.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/ireda-shares-jump-7-despite-20-fall-in-one-year-on-high-trading-volume-check-target-stop-loss-stock-performance-11794214570839.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex"
-      ],
-      "pubDate": "2026-11-10T05:55:26.775039Z"
-    },
-    {
-      "id": "7806e6036e7913456a212638b8b6fffe",
-      "title": "₹17 share declares ₹40 dividend; hits 5% upper circuit ahead of record date | Do you own as ex-date to fall soon",
-      "description": "Taparia Tools shares hit the 5% upper circuit at ₹17.89 ahead of the November 12 dividend record date. The company announced an interim dividend of ₹40 per share.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Rs_17_Share_Declares_Rs_40_Dividend_1794217517118_eeNl_1794217527073_Boly_2c35bc11-21f4-4f22-a58a-cd7993e7bd5a_IaVx.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/rs-17-share-declares-rs-40-dividend-hits-5-upper-circuit-ahead-of-record-date-do-you-own-as-ex-date-to-fall-soon-11794217379790.html",
-      "type": "news",
-      "categories": [
-        "Indian Finance"
-      ],
-      "pubDate": "2026-11-10T05:55:26.775006Z"
-    },
-    {
-      "id": "a9e5ea94824bc963d727890853f734e4",
-      "title": "KPI Green Energy shares jump 9% on massive volume spike ahead of Q2 results; what's driving the rally?",
-      "description": "KPI Green Energy shares rose 9% to ₹331 on Monday as trading volume surged to 64.35 times the weekly average, despite no immediate fundamental trigger. The rally came ahead of quarterly results and followed new project capacity energisations, though the stock remains down 34%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Gainers_1794226389687_2Z44_1794226396451_8UCH_191e891a-fb2e-4fab-9671-43d496a35885_zMHw.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/kpi-green-energy-shares-jump-9-on-massive-volume-spike-ahead-of-q2-results-whats-driving-the-rally-11794225977234.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-10T05:55:26.774803Z"
-    },
-    {
-      "id": "70ffe602f129f6288458d9c59694c176",
-      "title": "Chemplast Sanmar shares jump over 11% in biggest single-day gain in 10 months as Q2 rally gathers pace",
-      "description": "Chemplast Sanmar shares jumped 11.44% to ₹237 after stronger-than-expected Q2 FY27 results. Revenue rose 28% year on year to ₹1,323 crore, EBITDA reached ₹111 crore, and net loss narrowed to ₹5 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/Sterlite_Technologies_1791189453015_h82t_179118945_1794230022257_g0US_1794230022410_W22O_a69d2d40-9262-40a1-88b7-13b6d0b5c31c_KXcp.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/chemplast-sanmar-shares-jump-over-11-in-biggest-single-day-gain-in-10-months-as-q2-rally-gathers-pace-11794229336025.html",
-      "type": "news",
-      "categories": [
-        "Earnings"
-      ],
-      "pubDate": "2026-11-10T05:55:26.774768Z"
-    },
-    {
-      "id": "5d7fcc114cc3ac7f936ab0219fe0ccad",
-      "title": "AMD stock rallies 12% as Google Cloud taps its EPYC processors for next-generation AI infrastructure",
-      "description": "AMD shares rose 12.5% after the company announced its fifth-generation EPYC processors will power Google Cloud TPU 8tx systems. The partnership combines AMD CPUs and security technology with Google’s AI accelerators to support confidential AI workloads, protecting sensitive data as it is processed. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/09/1600x900/logo/AMD_2_1794243018718_8fWf_1794243023878_lyqi_ebcd4f88-e7f9-49b6-b840-2e12a91194dd_Bcwe.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/amd-stock-rallies-12-as-google-cloud-taps-its-epyc-processors-for-next-generation-ai-infrastructure-11794242504072.html",
-      "type": "news",
-      "categories": [
-        "Indian Finance"
-      ],
-      "pubDate": "2026-11-10T05:55:26.774666Z"
-    },
-    {
-      "id": "cfdf216706a5bb5086df4b621e588257",
-      "title": "Upcoming IPOs: SEBI clears 8 issues, including Mahanadi Coalfields, Veritas Finance and Sagar Defence; details here",
-      "description": "India’s IPO pipeline is gaining pace, with eight companies—including Mahanadi Coalfields, Veritas Finance, Razorpay and MakeMyTrip’s Indian subsidiary—moving closer to public offerings. Their proposed issues range from fresh capital raises to offers for sale, and vary widely in size and structure. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/10/1600x900/logo/SEBI_Clears_8_Upcoming_IPOs_1794284553048_lEnr_1794284557344_Vz05_d75cd06b-ea18-44e3-9a36-bdb62b3ee49d_4VKr.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-sebi-clears-8-issues-including-mahanadi-coalfields-veritas-finance-and-sagar-defence-details-here-11794281756897.html",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-11-10T05:55:26.774227Z"
-    },
-    {
-      "id": "c0691b48464625f3a36ea65988da3318",
-      "title": "AMFI Rejig: Reliance's Jio Platforms, NSE, Lenskart, LG among 7 stocks set for large cap upgrade - Vedanta in mid cap?",
-      "description": "AMFI’s upcoming stock categorisation may bring substantial changes across market-cap segments. Nuvama predicts seven possible additions to the large-cap category and seven potential downgrades, alongside shifts between mid-cap and small-cap stocks. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
-      "imageUrl": "https://www.livemint.com/lm-img/img/2026/11/10/1600x900/logo/AMFI_Large_Cap_Upgrade_Infographic_1794287520076_bWPO_1794287523626_EfSv_327eb8a3-783f-44b3-ac61-3e33cce7b311_IdJ2.png",
-      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/amfi-rejig-reliances-jio-platforms-nse-lenskart-lg-among-7-stocks-set-for-large-cap-upgrade-vedanta-in-mid-cap-11794286571524.html",
-      "type": "news",
-      "categories": [
-        "Nifty & Sensex",
-        "Corporate"
-      ],
-      "pubDate": "2026-11-10T05:55:26.774074Z"
-    },
-    {
-      "id": "39f351a6869e32e9774b8bc3a589b904",
-      "title": "RBI said to query bank valuations of some bond derivative trades",
-      "description": "India's central bank has informed some lenders about the need to adjust bond forward accounting practices. This change could impact billions of dollars in assets across the banking sector. The Reserve Bank of India suggested using Level 3 inputs for valuing bond-forward trades during recent audits. Banks have been in discussions with industry associations and clearinghouses for potential solutions.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135696624,imgsize-73568.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/bonds/rbi-said-to-query-bank-valuations-of-some-bond-derivative-trades/articleshow/135696624.cms",
-      "type": "news",
-      "categories": [
-        "Banking"
-      ],
-      "pubDate": "2026-11-10T05:55:25.573818Z"
-    },
-    {
-      "id": "24a0a9b77191ed265b10d3a0bc2c908a",
-      "title": "Anthropic plans IPO live stream with Amodei, JPMorgan CEO Dimon",
-      "description": "Anthropic PBC is preparing for a live-streamed event featuring CEO Dario Amodei and JPMorgan Chase CEO Jamie Dimon. This event is aimed at marketing their upcoming initial public offering, which might break records. The IPO is set to begin marketing shortly and is planned to debut before the Thanksgiving holiday. Anthropic is targeting an offering size similar to SpaceX's IPO.",
-      "imageUrl": "https://img.etimg.com/photo/msid-135699137,imgsize-122542.cms",
-      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropic-plans-ipo-live-stream-with-amodei-jpmorgan-ceo-dimon/articleshow/135699137.cms",
-      "type": "news",
-      "categories": [
-        "IPO"
-      ],
-      "pubDate": "2026-11-10T05:55:25.573721Z"
     }
   ]
 }
