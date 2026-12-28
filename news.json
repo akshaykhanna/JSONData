@@ -1,6 +1,194 @@
 {
   "news": [
     {
+      "id": "4456d2f2bb0766172a16dbdf83b56a6f",
+      "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
+      "description": "EQT-backed Straive has filed for a ₹3,000 crore IPO entirely through an offer for sale, while Vertis Infrastructure Trust plans to raise funds through an offer for sale of up to 21.48 crore units. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261225/full-126122500821.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-12-28T04:46:13.519372Z"
+    },
+    {
+      "id": "ebef42891c02332af6f13ff0e8ae2299",
+      "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
+      "description": "Analysts are cautiously optimistic about HDFC Bank for 2027, with the focus gradually shifting from post-merger consolidation to sustainable earnings growth and profitability expansion. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800063.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-28T04:46:13.519133Z"
+    },
+    {
+      "id": "ac47f7fafcb7ae331d39792cc6d1679b",
+      "title": "Stock Market LIVE: Sensex down 100 pts, Nifty around 25,200; VIX jumps 8%",
+      "description": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 0.27 per cent and 0.46 per cent, respectively. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800070.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-28T04:46:13.519028Z"
+    },
+    {
+      "id": "2671d8891d07a6e592704fdefe936fa9",
+      "title": "Stocks to watch: Infosys, Dr Reddy's, Olectra Green, IREDA, Tata Power",
+      "description": "Stock to watch today: Infosys, Dr Reddy's Laboratories, Olectra Green, IREDA, Tata Power and RailTel Corporation of India are among the stocks in focus on key business developments. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800085.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/stocks-to-watch-december-28-infosys-dr-reddy-s-olectra-green-ireda-tata-power-126122800085_1.html",
+      "type": "news",
+      "categories": [
+        "Corporate"
+      ],
+      "pubDate": "2026-12-28T04:46:13.519000Z"
+    },
+    {
+      "id": "1e45880b7c84892b28569f1683e9bb86",
+      "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+      "description": "The NSE Nifty 50 Index has dropped more than 3% in December after posting its best month since 2020 in November, a rally that briefly erased its losses for the year and took it close to a record high. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800092.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-28T04:46:13.518968Z"
+    },
+    {
+      "id": "63347ccc0ff1cd2d117a8124a855b6f1",
+      "title": "Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue",
+      "description": "Shriram Food Industry IPO opens on Monday, December 28, 2026, with a ₹150.43 crore issue. Check the price band, lot size, key dates, and company details. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800139.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/shriram-food-industry-ipo-why-sbi-securities-recommends-avoiding-the-issue-126122800139_1.html",
+      "type": "news",
+      "categories": [
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-28T04:46:13.518904Z"
+    },
+    {
+      "id": "4fc97a8235d1611d8975b2ca6a70ccfc",
+      "title": "Oswal Cables IPO: Brokerages mixed on ₹435-cr issue; check key details",
+      "description": "The IPO comprises a fresh issue of 2.83 crore shares worth ₹300 crore and an offer for sale of 1.27 crore shares aggregating ₹135 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800146.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html",
+      "type": "news",
+      "categories": [
+        "IPO"
+      ],
+      "pubDate": "2026-12-28T04:46:13.518870Z"
+    },
+    {
+      "id": "06e101713e03f59350f0cebcaaff6df7",
+      "title": "Anjali Labtech makes stellar debut, lists at 50% premium over IPO price",
+      "description": "The stock opened at ₹807 on the National Stock Exchange (NSE), a gain of 49.8 per cent over the issue price of ₹539. On the BSE, it debuted at ₹805, translating into a premium of 49.4 per cent. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261228/full-126122800172.jpg",
+      "fullArticleLink": "https://www.business-standard.com/markets/news/anjali-labtech-makes-stellar-debut-lists-at-50-premium-over-ipo-price-126122800172_1.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "IPO"
+      ],
+      "pubDate": "2026-12-28T04:46:13.518716Z"
+    },
+    {
+      "id": "a7670d0bfe69123bed4d330a221eadb5",
+      "title": "JSW enters India’s passenger vehicle market with ambitious expansion plans",
+      "description": "JSW Motors aims to sell one million passenger vehicles a year across its brands by 2030. Its commercial vehicle arm, JSW Greentech, targets 100,000 electric trucks and buses by the same year. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/JSW_Motors_Sajjan_Jindal_1798390908494_ntxQ_1798390923652_Axnx_03443f90-3ae4-4200-91ad-5650e00ddd8e_ePj2.jpeg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-28T04:46:12.834108Z"
+    },
+    {
+      "id": "7d0cf15e470681c921ac9890d402ddbc",
+      "title": "Hexaware’s new CEO Vivek Jetley to get $2.4 million in first-year cash pay",
+      "description": "Jetley's compensation includes a base salary of $1 million and an annual bonus of another $1 million, linked to revenue and operating margin targets, among other performance metrics. He is also expected to receive a one-time signing bonus of $433,000. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/Vivek_Jetley_1798430975115_jy8R_1798430975332_KXg7_b5dcc5f9-fd1d-47e7-b481-fe9c50e6c678_oT28.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/hexaware-new-ceo-vivek-jetley-salary-compensation-package-11798381477464.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-28T04:46:12.833936Z"
+    },
+    {
+      "id": "b0d5cf04d533a1a86b99e671682cf33f",
+      "title": "Stock market outlook today, Dec 28: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "description": "Stock market prediction for Monday, 28 December, 2026: The Indian stock market is likely to open on a lower note as GIFT Nifty signalled a muted opening on Monday. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/prediction_everyday_1798420537982_pJZj_1798420538115_oly6_2020c1e8-3024-4d4a-a9fa-630e05e0923b_69rP.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-dec-28-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11798418799869.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-28T04:46:12.228857Z"
+    },
+    {
+      "id": "e9f51f970a95ec8c1562cd1a61650cb9",
+      "title": "Nifty today: Index below 20-DMA; Sudeep Shah sees downside to 24,600 if 25,000 breaks; bullish on Pharma, Private Banks",
+      "description": "Nifty prediction today: SBI Securities' Sudeep Shah said that the Nifty index has fallen below 20-DMA. If Nifty index falls below 25,000, the selling will intensify and the index may up to 24,600. Nifty has support in the range of 25,050 to 25,000 while 25,500 will act as resistance.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/nifty_below_20_dma_1798425383656_rdOU_1798425390388_LVBr_ae839187-0939-4371-92e5-e9dbd4b0fd37_Bkbx.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/nifty-today-index-below-20-dma-sudeep-shah-sees-downside-to-24-600-if-25-000-breaks-bullish-on-pharma-private-banks-11798424810889.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-28T04:46:12.228661Z"
+    },
+    {
+      "id": "6a8e13c13b603b225bf1ba9634b872ea",
+      "title": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns",
+      "description": "Yes Bank share price opened at ₹20.60 apiece on NSE today, as compared to previous close of ₹19.69 on Thursday last week and touched an intraday high of ₹20.78 on December 28. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/Yes_Bank_1798432089939_LbPT_1798432090056_jMkp_dbe8e13f-3639-4894-b484-545746f1d3c7_w9Ip.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-jump-5-today-on-fundraise-plan-japans-smfg-stake-hike-is-it-time-to-book-profits-target-returns-11798430444613.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Earnings"
+      ],
+      "pubDate": "2026-12-28T04:46:12.228356Z"
+    },
+    {
+      "id": "363f44ec2bcaa8f629cac02f1b3b89aa",
+      "title": "Voltas among 5 Nifty500 stocks flashing RSI Trending Up signal",
+      "description": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector.",
+      "imageUrl": "https://img.etimg.com/photo/msid-136968400,imgsize-389417.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/voltas-among-5-nifty500-stocks-flashing-rsi-trending-up-signal/slideshow/136968514.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-28T04:46:11.587120Z"
+    },
+    {
+      "id": "71ece759f051d1ace44abd8e8bc51a86",
+      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
+      "description": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137074927,imgsize-21258.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-28T04:46:11.586226Z"
+    },
+    {
       "id": "76fdec63a6dd1cc861e285ca1f7c3cab",
       "title": "Swara Baby Products shares rally nearly 10% after Q2 profit rises 35% YoY",
       "description": "Swara Baby Products shares rise nearly 10 per cent after Q2 FY27 net profit jumps 35 per cent YoY to Rs 21.8 crore, while revenue climbs 46.3 per cent to Rs 407.2 crore. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
