@@ -1,6 +1,196 @@
 {
   "news": [
     {
+      "id": "3384b8b324627086edddb737bc91f5de",
+      "title": "Japan’s SMBC to raise Yes Bank stake to 62% with ₹53,180 crore investment",
+      "description": "As part of the deal, Sumitomo Mitsui Banking Corp., a wholly owned subsidiary of SMFG and an existing shareholder of Yes Bank, will invest up to $5.7 billion in fresh equity and amalgamate its four Indian branches with the bank. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/29/1600x900/logo/INDIA-YES-BANK-28_1798548531411_6MP8_1798548552877_VZSl_4140d99c-c656-44fb-88d1-c1d978944cc8_IRgh.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-31T04:58:57.513954Z"
+    },
+    {
+      "id": "6a4789d21de98b4873b40d5d4ef90e47",
+      "title": "Kering shares dip after CEO calls top-spending Gucci clients ‘crazies’, says company ‘milks them like cows’",
+      "description": "Kering is the parent company for brands like Gucci and Balenciaga. Its CEO was recently spotted calling top clients 'crazies' for spending €100,000 annually during an event. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/217905_1798634453286_a4ab_1798634456939_9I6d_db14a478-9f45-4184-80bd-050a8c5c51c5_oqYQ.jpg",
+      "fullArticleLink": "https://www.livemint.com/companies/news/kering-shares-dip-after-ceo-calls-top-spending-gucci-clients-crazies-says-company-milks-them-like-cows-11798630876892.html",
+      "type": "news",
+      "categories": [
+        "Indian Finance"
+      ],
+      "pubDate": "2026-12-31T04:58:57.513811Z"
+    },
+    {
+      "id": "9fa2ba50b2dc09b9234d57037a363d04",
+      "title": "Reliance and Adani led wealth creation in 2026. Who will top the charts in 2027?",
+      "description": "A Mint analysis of India’s 10 largest conglomerates finds that only five added market value in 2026, with Reliance’s gains boosted by Jio’s listing. As Tata and Godrej extend their declines, the race for wealth creation in 2027 will hinge on earnings growth, margins and execution. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/USA-ETHANE-EXPORTS-CHINA-0_1750864622947_1798633610238_etrT_9000d669-1d2d-4341-8cdd-c23f2e715d96_XN0j.JPG",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/reliance-and-adani-led-wealth-creation-in-2026-who-will-top-the-charts-in-2027-11797416534241.html",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "IPO",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969540Z"
+    },
+    {
+      "id": "8c7599383723717c597928ec978e5ddc",
+      "title": "Where Will Tata Power stock be in the next five years?",
+      "description": "Tata Power’s renewable expansion and new projects offer growth potential, but slowing profit growth, margin pressure, rising debt and unresolved legal risks could weigh on returns. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/INDIA-RENEWABLES-SUMMIT-13_1795694031572_gx6R_1795_1798634685347_DHIB_1798634685504_f0fB_d2bc996d-4af6-470f-b583-38018936f600_Tz8y.JPG",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/tata-power-share-price-tata-power-stock-analysis-11798634203499.html",
+      "type": "news",
+      "categories": [
+        "Earnings",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969498Z"
+    },
+    {
+      "id": "8b5f0887d80b744153982fd985c9f12d",
+      "title": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
+      "description": "Top stocks to watch today, Wednesday, 30 December 2026: Yes Bank, BHEL, Adani Group stocks, RBL Bank, IRFC, Zydus Lifesciences among shares in focus on Thursday. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/STW_31_1798681564458_8ZHa_1798681564598_pavj_c898aa7a-632b-478f-872a-783a5793a338_eA7T.png",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-yes-bank-bhel-adani-group-irfc-shares-in-focus-on-thursday-dec-31-full-list-here-11798680584675.html",
+      "type": "news",
+      "categories": [
+        "Banking",
+        "Corporate"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969409Z"
+    },
+    {
+      "id": "28a5016fd1e94cebf3d9f5e80e00fec4",
+      "title": "Market set to snap 10-year winning streak in 2026",
+      "description": "Profit booking amid rising crude and interest rates keeps the Nifty from settling above the December 2025 level of 26,129.6. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/28/1600x900/logo/INDIA-NSE-12_1790344722206_1798453702096_yEZF_1798453702215_tkjT_a688da4a-606b-4f36-8c79-7702c57c2d60_9tqD.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/nifty-50-winning-streak-risk-rbi-rate-hike-crude-oil-block-deals-2026-11798442415521.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969376Z"
+    },
+    {
+      "id": "86bf38a9d17a29c86dbb07df5a68e338",
+      "title": "Small-caps beat gold and bonds, but large-caps may lead in 2027",
+      "description": "Domestic inflows and strong profit growth lifted small cap stocks past bullion and bonds in a turbulent year. With valuations turning attractive, market leadership is expected to shift toward large-caps in 2027, while bonds may offer steadier returns. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/INDIA-EQUITIES-TAXATION-0_1796783538195_fKEA_17967_1798624094785_gH6J_1798624094936_hTDv_c6fa0009-9112-4833-a685-b95596633638_9Rat.JPG",
+      "fullArticleLink": "https://www.livemint.com/market/2026-asset-scorecard-small-caps-outshine-gold-and-bonds-large-caps-eye-2027-rebound-11797421167581.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969337Z"
+    },
+    {
+      "id": "c699ba2bd73d0ed4047a323971a97e81",
+      "title": "The sectors that stood out in a turbulent year for the Nifty",
+      "description": "Nifty Pharma led sectoral indices with a 37% gain, while defence rose 20%, though returns were concentrated in a handful of stocks. Banks, capital goods and realty also advanced. Auto was flat, while IT fell 14% and FMCG dropped 12%. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/INDIA-BSE-10_1718252822146_1798645241928_74h2_81b576cd-534b-4e1d-837b-3adea2cf04ed_m6Lx.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/the-sectors-that-stood-out-in-a-turbulent-year-for-the-nifty-11798189531786.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969153Z"
+    },
+    {
+      "id": "f85df332c8b86f518ce600ccaeefa487",
+      "title": "Stock to buy today for intraday: Religare Broking picks Meesho; check target price, stop loss",
+      "description": "Stock to buy today for intraday: Brokerage firm Religare Broking has recommended Messho shares for intraday trading today. It has assigned a target price of ₹294, implying an upside of 7% from the previous close of ₹274.35 on NSE. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/stock_to_buy_intraday_1798686792268_8pML_1798686797154_Ziu6_6b3ef055-2c0c-47a0-8ba6-38e4c0626856_H2l8.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/stock-to-buy-today-for-intraday-religare-broking-picks-meesho-check-target-price-stop-loss-11798686200767.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-31T04:58:56.969058Z"
+    },
+    {
+      "id": "15fbb7cb2c9cc0b18840a5e3ba706086",
+      "title": "End of a streak: decoding 2026’s markets in 5 charts",
+      "description": "War, oil and foreign outflows snapped the market’s decade-long winning streak in 2026, even as IPO fundraising hit a record high. Now, with flows returning, earnings must do the heavy lifting in 2027.&nbsp;. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/3-0-64268220-bse--3--0_1679804518242_1798687392543_czN5_14dc1ac6-9f30-4499-99db-e0670c30e199_KM95.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Earnings",
+        "IPO"
+      ],
+      "pubDate": "2026-12-31T04:58:56.968939Z"
+    },
+    {
+      "id": "3f06eb09888ad25882d9fd364d0a8791",
+      "title": "Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?",
+      "description": "Vedanta shares gained 5% after the Vedanta Group announced its revenue and profit goals. Notably, Vedanta Group has now set a target of achieving $50 billion in revenue and $20 billion in profit within two years. Vedanta was demerged into 5 separate listed companies in June 2026. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader.",
+      "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/vedanta_stock_buy_sell_hold_1798691312802_u3IF_1798691324486_kMlG_952c1234-7ce4-4d79-8b9c-8f85ef657232_MF6E.jpg",
+      "fullArticleLink": "https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-31T04:58:56.968797Z"
+    },
+    {
+      "id": "77c4f1121ca45f0f8459b81aea542378",
+      "title": "Smallcap stocks strike back! 10 multibaggers that doubled investors’ money in 2026",
+      "description": "India’s Nifty Smallcap 250 rebounded in 2026, gaining 6% after falling 7% last year and outperforming the Nifty 50 and Nifty Midcap 150, which declined 4% and 1%, respectively, through December 30. Sterlite Technologies surged 462%, leading index constituents, while Rubicon Research rose 225%. Sansera Engineering and Aditya Infotech advanced 214% each; Welspun Corp, MTAR Technologies, Ather Energy, HFCL, Aether.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137187973,imgsize-28693.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex"
+      ],
+      "pubDate": "2026-12-31T04:58:56.295908Z"
+    },
+    {
+      "id": "a66b1fc43329cafe252210aad1cb3052",
+      "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+      "description": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments, and sector shifts closely.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137161223,imgsize-223312.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
+      "type": "news",
+      "categories": [
+        "Earnings"
+      ],
+      "pubDate": "2026-12-31T04:58:55.604474Z"
+    },
+    {
+      "id": "93ae6745bf857fa799b6deff9be99aa8",
+      "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+      "description": "The rupee weakened Wednesday as a stronger dollar and state-run oil firms’ purchases added pressure. The RBI let refiners source most dollars in markets, reducing direct reserve sales but leaving recovery more exposed to demand. Despite a 2% quarterly gain, the currency remained on track for an annual loss near 4%. The dollar reached a 22-month high, while markets saw.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137167014,imgsize-45838.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+      "type": "news",
+      "categories": [
+        "Nifty & Sensex",
+        "Banking",
+        "Earnings"
+      ],
+      "pubDate": "2026-12-31T04:58:55.604256Z"
+    },
+    {
+      "id": "6a7641c2121646293cdca4f964884f7f",
+      "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+      "description": "The rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases. Traders are pricing in a January hike and more tightening next year. Down about 4% this year, the currency has rebounded from record lows. Dealers expect RBI support below 94 per dollar, while higher Brent and year-end.",
+      "imageUrl": "https://img.etimg.com/photo/msid-137186739,imgsize-158832.cms",
+      "fullArticleLink": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms",
+      "type": "news",
+      "categories": [
+        "Banking"
+      ],
+      "pubDate": "2026-12-31T04:58:55.603751Z"
+    },
+    {
       "id": "22bb8639d3d0a1d2425e40ca6a498603",
       "title": "Infosys new salary structure: How FY27 hikes, 50% basic pay rule may affect employees' salaries – what we know",
       "description": "Infosys is changing its FY27 salary increments to consider employees’ latest ratings and performance across multiple appraisal cycles. The company is also revising salary components to align with labour codes, potentially increasing PF contributions and gratuity for some employees. This key financial update highlights evolving market dynamics, strategic corporate disclosures, and broader economic sentiment as investors track earnings, regulatory developments.",
